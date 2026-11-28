@@ -3,6 +3,12 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 28/11 A (pedido 20261128-163839 da Central do PC, teto US$ 9)
+- 42 vídeos na Conferir (14 produtos, 2811A-01..15, trabalhos p616-p629), US$ 4,27. Pulado p12 (impressora térmica: só arte de propaganda).
+- Fiscal Sonnet (imagens): 7 cenas reprovadas (p04C, p05B, p07A/C, p08B, p09C, p14C). K23: 0 por enfeite. K24: p04B, p13, p15 iguais à foto; p04C e p05B não.
+- Fiscal final: 33 OK, 6 AVISO (p01A/B emenda na cabeceira, p05 A/B/C inox escuro e cesto diferente, p06B cor), 3 DESCARTAR (p02 A/B/C: encosto liso em vez da moldura vazada).
+- Sem cena aprovada (montados com aviso): p01, p06, p07. Container reiniciou no render: retomado com retomar_fase2.sh, sem gasto extra.
+
 ## Lista 27/11 B (27/11 ~19h30-21h UTC; pedido 20261127-161944 do botão "Iniciar produção" da Central do PC, teto US$ 9; trabalhos p604-p615)
 - 15 pedidos; nenhum do Kevin (conferido também com a lista dele de 27/11). Pulados pelo Fichador antes de gastar: p06 trilhos + suportes (só infográfico/colagem), p07 banqueta Mila (variantes misturadas), p08 combo furadeira UTOSL (1 foto, arte de propaganda).
 - 12 produtos com A, B e C (36 vídeos, 2711B-01..15) na aba Conferir (Postagens + aba Conferir do PC), pendentes. producao_status: pronto (os outros pedidos mantidos).
