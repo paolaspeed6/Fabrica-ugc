@@ -152,3 +152,6 @@ Problemas de qualidade sem perda (vídeo postado mesmo assim):
 
 ## Lista 27/11 B (27/11)
 - 20 refações de imagem (US$ 0,79; 12 da fase 1 + 8 reprovadas pela Sonnet já liberadas); falharam de novo: p01 A/B/C, p05 A/B/C, p09 B, p10 A/C, p11 A, p13 B/C, p14 C (+ p02 B, p03 B, p04 A, p12 B sem refação). 19 clipes (US$ 1,90). Fiscal final: 13 AVISO, 0 descartar.
+
+## Lista 28/11 B (28/11)
+- 10 refações de imagem na fase 1; falharam de novo por borda: p01 C, p02 A, p03 B, p07 C. Reprovadas pela Sonnet depois de liberadas: p04 C, p15 B/C (sem refação). Gasto total US$ 4,12.

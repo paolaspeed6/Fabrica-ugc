@@ -3,6 +3,11 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 28/11 B (28/11, pedido 20261128-183024 da Central)
+- 36 vídeos na Conferir (12 produtos, 2811B-01..15, trabalhos p630-p641), US$ 4,12 (teto 9). Pulados: p06 cadeira (variantes misturadas, só arte), p13 compressor de pneu (veículo), p14 defensa de barco.
+- Refação única: p04A p05B/C p08A/B/C p10A/B p12A/B; falharam 2x por borda: p01C p02A p03B p07C. p08A: Gemini reprovou, orquestrador aprovou contra a foto 01. Sonnet reprovou p04C (espelho virou vão) e p15B/C (botões inventados).
+- Fiscal final: 36 OK; aviso de enquadramento em p04 (sapateira cortada em alguns quadros).
+
 ## Lista 28/11 A (pedido 20261128-163839 da Central do PC, teto US$ 9)
 - 42 vídeos na Conferir (14 produtos, 2811A-01..15, trabalhos p616-p629), US$ 4,27. Pulado p12 (impressora térmica: só arte de propaganda).
 - Fiscal Sonnet (imagens): 7 cenas reprovadas (p04C, p05B, p07A/C, p08B, p09C, p14C). K23: 0 por enfeite. K24: p04B, p13, p15 iguais à foto; p04C e p05B não.
