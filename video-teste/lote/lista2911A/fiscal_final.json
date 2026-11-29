@@ -1,0 +1,158 @@
+{
+ "p01A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p01B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p01C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p02A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p02B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p02C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p03A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p03B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p03C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p04A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p04B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p04C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p08A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p08B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p08C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p09A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p09B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p09C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p10A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p10B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p10C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p14A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p14B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p14C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p15A": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p15B": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p15C": {
+  "veredito": "OK",
+  "motivo": "produto confere com a foto 01"
+ },
+ "p05A": {
+  "veredito": "DESCARTAR",
+  "motivo": "cena mostra 8 a 10 cadeiras (foto 01 = 6) e cadeiras mais escuras que a foto"
+ },
+ "p07A": {
+  "veredito": "AVISO",
+  "motivo": "pás mais escuras/marrom (foto: nogueira avermelhada) e mais finas"
+ },
+ "p05B": {
+  "veredito": "DESCARTAR",
+  "motivo": "cena mostra 8 a 10 cadeiras (foto 01 = 6) e cadeiras mais escuras que a foto"
+ },
+ "p07B": {
+  "veredito": "AVISO",
+  "motivo": "pás mais escuras/marrom (foto: nogueira avermelhada) e mais finas"
+ },
+ "p05C": {
+  "veredito": "DESCARTAR",
+  "motivo": "cena mostra 8 a 10 cadeiras (foto 01 = 6) e cadeiras mais escuras que a foto"
+ },
+ "p07C": {
+  "veredito": "AVISO",
+  "motivo": "pás mais escuras/marrom (foto: nogueira avermelhada) e mais finas"
+ },
+ "p06A": {
+  "veredito": "AVISO",
+  "motivo": "dourado mais alaranjado e martelado mais fino que a foto; pote branco ao fundo"
+ },
+ "p06B": {
+  "veredito": "AVISO",
+  "motivo": "dourado mais alaranjado, martelado fino, lixeira mais esguia; frasco/pote ao fundo"
+ },
+ "p06C": {
+  "veredito": "AVISO",
+  "motivo": "dourado mais escuro e martelado mais fino; frasco de sabonete ao fundo"
+ },
+ "p13A": {
+  "veredito": "AVISO",
+  "motivo": "frasco de sabonete na pia ao fundo; ferro mais escuro que o cinza grafite da foto"
+ },
+ "p13B": {
+  "veredito": "AVISO",
+  "motivo": "frasco de sabonete na pia ao fundo; ferro mais escuro que o cinza grafite da foto"
+ },
+ "p13C": {
+  "veredito": "AVISO",
+  "motivo": "frasco de sabonete na pia ao fundo; ferro mais escuro que o cinza grafite da foto"
+ }
+}

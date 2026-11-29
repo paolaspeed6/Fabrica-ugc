@@ -3,6 +3,12 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 29/11 A (29/11; pedido 20261128-183130 do botão da Central do PC, teto US$ 9; trabalhos p642-p654)
+- 39 vídeos na Conferir (13 produtos, 2911A-01..15), US$ 4,29 pelo saldo WaveSpeed (54,31 -> 50,03; gasto.json marca 4,62 porque conta 6 chamadas do p03 que deram erro 400). Pulados: p11 arranhador (gatos em todas as fotos, modelos misturados), p12 radiador Gol (peça de carro).
+- p03 gaiola: refs_variante.py tirou as 2 refs (comparou com a foto 01, que não era ref) -> fotos_ref vazio -> HTTP 400 "images required". Corrigido à mão (só 02) e gerado de novo. Gaiola vazia.
+- Fiscal Sonnet: 7 cenas reprovadas (p03B/C comedouros, p05C 8 cadeiras, p08A, p10A, p13C postes invertidos, p15A cordas). p05 sem cena aprovada (montado com aviso).
+- Fiscal final: 27 OK, 9 AVISO (p06 dourado/pote ao fundo, p07 pás mais escuras, p13 frasco ao fundo), 3 DESCARTAR (p05: 8-10 cadeiras). Avisos nos cartões.
+
 ## Lista 28/11 B (28/11, pedido 20261128-183024 da Central)
 - 36 vídeos na Conferir (12 produtos, 2811B-01..15, trabalhos p630-p641), US$ 4,12 (teto 9). Pulados: p06 cadeira (variantes misturadas, só arte), p13 compressor de pneu (veículo), p14 defensa de barco.
 - Refação única: p04A p05B/C p08A/B/C p10A/B p12A/B; falharam 2x por borda: p01C p02A p03B p07C. p08A: Gemini reprovou, orquestrador aprovou contra a foto 01. Sonnet reprovou p04C (espelho virou vão) e p15B/C (botões inventados).
