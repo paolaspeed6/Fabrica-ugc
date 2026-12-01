@@ -5,3 +5,4 @@ excluidos_kevin_2026-11-24.json
 excluidos_kevin_2026-11-25.json
 excluidos_kevin_2026-11-26.json
 excluidos_kevin_2026-11-27.json
+excluidos_kevin_2026-12-01.json
