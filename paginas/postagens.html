@@ -379,10 +379,14 @@ function render(){
     if(lixo.length){ const dt=el("details","nota"); dt.append(el("summary",null,`🗑️ Descartados (${lixo.length})`)); lixo.slice(0,60).forEach(p=>dt.append(linhaPedido(p))); l.append(dt); } };
   if(!fazer.length){ l.append(el("div","vazio","Tudo postado. Os vídeos do próximo lote aparecem aqui sozinhos.")); fim(); tela.append(l); return; }
   // a dona 27/11: o rodízio de um modelo por dia (15/11) não mudou nada; A, B e C voltam juntos, produtos mais antigos primeiro
-  const daVez=[...fazer].sort(porFeito);
+  // a dona 02/12: "as postagens estão desorganizadas": o mesmo produto aparecia picado (A, depois outro produto, depois B).
+  // Agora cada produto fica inteiro (A, B, C juntos), na ordem do lote; produto = dia + lote + nome
+  const grupo=p=>(p.dia||"")+"|"+loteDe(p)+"|"+p.produto, primeiro={};
+  fazer.forEach(p=>{ const g=grupo(p), o=p.ordem||0; if(primeiro[g]==null||o<primeiro[g]) primeiro[g]=o; });
+  const daVez=[...fazer].sort((a,b)=>(a.dia||"").localeCompare(b.dia||"")||loteDe(a).localeCompare(loteDe(b))||primeiro[grupo(a)]-primeiro[grupo(b)]||grupo(a).localeCompare(grupo(b))||(a.versao||"").localeCompare(b.versao||""));
   let atual=null;
   daVez.filter(acha).forEach(p=>{
-    const chave=(p.dia||"")+"|"+p.produto; const novo=chave!==atual;
+    const chave=grupo(p); const novo=chave!==atual;
     if(novo){ atual=chave; const s=el("div","sep"); const im=el("img"); if(p.poster) im.src=p.poster; im.alt=""; im.loading="lazy";
       const tx=el("div"); tx.append(el("span",null,"Lote "+dataBR(p.dia)),el("b",null,p.produto)); s.append(im,tx); l.append(s); }
     l.append(linhaVideo(p,novo));
@@ -478,7 +482,7 @@ function montaForm(){
       const ganchos=gsel.map(g=>g()); await db.collection("tiktokshop").add({titulo:titulo.value.trim(),quantidade:+qtd.value,calcado:calcadoEscolhido(),calcado_outro:tipo.value==="__outro",calcado_genero:tipo.value==="__outro"?outroGen.value:null,link:link.value.trim(),cor:cor.value.trim(),obs:obs.value.trim(),clipes,ganchos,status:"aguardando",criado_em:new Date().toISOString()});
       f.reset(); delete f.dataset.confirmouPoucos; montaGanchos(); escolhidos=[]; desenha(); msg.textContent="Pedido enviado. Agora é só pedir ao Claude no chat: “edita o TikTok Shop”."; medirEspaco();
     }catch(e){ const c=e&&e.code;
-      msg.textContent=c==="too_large"?"Um clipe passou de 20 MB.":c==="quota_or_state"?"Espaço da página cheio: apague os clipes brutos de pedidos já postados.":c==="unsupported_type"?"Formato não aceito. Use MP4, MOV, JPG ou PNG.":"Não enviou, toque de novo.";
+      msg.textContent=c==="too_large"?"Um clipe passou de 20 MB.":c==="quota_or_state"?"Espaço da página cheio: toque em 🧹 Liberar espaço (logo abaixo) e envie de novo.":c==="unsupported_type"?"Formato não aceito. Use MP4, MOV, JPG ou PNG.":"Não enviou, toque de novo.";
       // clipes que subiram antes do erro não ficam órfãos
       for(const x of clipes){ try{ await assets.delete(x.id); }catch(_){} }
     }
@@ -585,6 +589,13 @@ function renderTTS(l){
   if(assets){ if(!formTTS) formTTS=montaForm(); l.append(formTTS); }
   else l.append(el("div","vazio","Para enviar clipes, abra esta página no app do Claude logada como dona."));
   if(espaco) l.append(el("div","nota",espaco));
+  // a dona 01/12: um toque só para liberar espaço (clipes brutos de todos os pedidos já prontos; os criativos ficam)
+  const comBrutos=tts.filter(p=>(p.status==="pronto"||p.status==="cancelado")&&(p.clipes||[]).length);
+  if(assets&&comBrutos.length){ const nb=comBrutos.reduce((t,p)=>t+(p.clipes||[]).reduce((u,c)=>u+(c.bytes||0),0),0);
+    const lb=el("button","b postei",`🧹 Liberar espaço: apagar clipes brutos de ${comBrutos.length} pedido(s) prontos (${Math.round(nb/1048576)} MB)`);
+    lb.onclick=async()=>{ lb.disabled=true; let ok=0; for(const p of comBrutos){ lb.textContent=`Apagando… ${ok}/${comBrutos.length}`; try{ await apagarClipes(p,false); ok++; }catch(_){} }
+      lb.textContent=`Pronto: ${ok} pedido(s) limpos. Os vídeos prontos continuam aqui.`; };
+    l.append(lb); }
   const achaT=p=>!busca||semAc([p.produto,p.link,p.cor].join(" ")).includes(busca);
   const todos=tts.filter(achaT).sort((a,b)=>(a.criado_em||"").localeCompare(b.criado_em||""));
   const fim=p=>p.status==="pronto"&&(p.criativos||[]).length&&(p.criativos||[]).every(c=>c.postado_em);
