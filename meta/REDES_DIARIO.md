@@ -1,5 +1,7 @@
 # Postagem nas redes, 6 por dia (a dona, 28/10)
 
+> **DESATIVADA em 04/12/2026** (a dona: sem visualização desde o início, parece bot). A tarefa trig_01SbdhGUDGc1uRG5H4x7aehs está desligada; só religar se ela pedir.
+
 - Vídeos: coleção `posts` da Postagens com status `pronto` ou `postado` (já postado na Shopee também vale), só layouts **A e C**,
   alternando A, C, A, C. Ordem (a dona, 28/10): 1º puffs, poltronas, penteadeiras, lustres, aparadores (ESTRELAS),
   depois móveis bonitos (BONITOS), depois o resto; ferramentas e eletrônicos (FIM) por último; dentro de cada grupo, lote mais novo primeiro.
