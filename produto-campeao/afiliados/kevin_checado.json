@@ -1,7 +1,8 @@
 {
- "quando": "2026-12-08T08:41:53.945291+00:00",
- "epoch": 1796719313.9453082,
+ "quando": "2026-12-08T11:14:52.818536+00:00",
+ "epoch": 1796728492.8185568,
  "titulos": [
+  "excluidos_kevin_2026-12-08.json",
   "excluidos_kevin_2026-12-06.json",
   "excluidos_kevin_2026-12-05.json",
   "excluidos_kevin_2026-12-01.json",
@@ -14,6 +15,7 @@
   "excluidos_kevin_2026-11-10_inicial.json"
  ],
  "mods": {
+  "excluidos_kevin_2026-12-08.json": "2026-12-08T11:13:40.756Z",
   "excluidos_kevin_2026-12-06.json": "2026-12-06T17:55:20.308Z",
   "excluidos_kevin_2026-12-05.json": "2026-12-05T20:58:23.551Z",
   "excluidos_kevin_2026-12-01.json": "2026-12-01T13:36:54.215Z",
