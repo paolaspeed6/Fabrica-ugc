@@ -132,7 +132,7 @@ def main():
     ap.add_argument("--preco-min", type=float, default=200)
     ap.add_argument("--max-vendidos", type=int, default=30)
     ap.add_argument("--nota-min", type=float, default=4.6)
-    ap.add_argument("--comissao-min", type=float, default=25)  # a dona 08/12: nada abaixo de R$ 25
+    ap.add_argument("--comissao-min", type=float, default=10)  # a dona 08/12: < R$ 25 só se tiver 0 vídeos (o filtro do PC decide); < R$ 10 nunca
     ap.add_argument("--palavras", default=str(BASE / "palavras.txt"))
     a = ap.parse_args()
 

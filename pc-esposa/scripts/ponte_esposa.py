@@ -250,15 +250,20 @@ def _regua_producao():
     return com, vid, dias
 
 
-def _passa(com, com_min, videos, max_vid):
+def _passa(com, com_min, videos, max_vid, vendas=None):
+    """a dona 08/12: comissão >= R$ 25 e vídeos <= máximo do perfil. De R$ 10 a 25 SÓ se for estratégico:
+    0 vídeos e vendendo (10+ vendas). Abaixo de R$ 10 nunca."""
     try:
-        if com in (None, '') or float(str(com).replace(',', '.')) < com_min:
-            return False
+        c = float(str(com).replace(',', '.'))
     except Exception:
         return False
-    n = re.findall(r'\d+', str(videos or '').replace('.', ''))
-    return not n or int(n[0]) <= max_vid  # "10+" conta como 10
-
+    def num(x):
+        n = re.findall(r'\d+', str(x or '').replace('.', ''))
+        return int(n[0]) if n else None  # "10+" conta como 10
+    v = num(videos)
+    if c >= com_min:
+        return v is None or v <= max_vid
+    return c >= 10 and v == 0 and (num(vendas) or 0) >= 10
 
 def aprovados_filtro():
     try:
@@ -289,7 +294,7 @@ def aprovados_filtro():
             continue
         # a dona 08/12: "muitos produtos com menos de 25 de comissão e com muitos vídeos" -> reconfere na hora
         # com a régua ATUAL (aprovado de dias atrás tem vídeos e comissão velhos)
-        if (l.get('data') or '')[:10] < limite or not _passa(l.get('comissao_rs'), com_min, l.get('videos'), max_vid):
+        if (l.get('data') or '')[:10] < limite or not _passa(l.get('comissao_rs'), com_min, l.get('videos'), max_vid, l.get('vendas')):
             continue
         if (tin.get(k) or {}).get('d') == 'nao':
             continue
@@ -473,7 +478,7 @@ def _candidatos_novos():
     except Exception:
         pass
     rg = ler(os.path.join(AFI, 'regua_filtro.json'), {})
-    minimo = _regua_producao()[0]  # a dona 08/12: nada abaixo de R$ 25 nem vai para o filtro
+    minimo = 10.0  # a dona 08/12: < R$ 10 nem vai para o filtro; de 10 a 25 o filtro confere se tem 0 vídeos
     out = []
     for c in fila if isinstance(fila, list) else []:
         k = _id(c.get('itemId'))

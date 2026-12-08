@@ -78,7 +78,7 @@ def semear(tk):
     pular(tk)
 
 
-COMISSAO_MIN = 25.0
+COMISSAO_MIN = 10.0  # a dona 08/12: de 10 a 25 só com 0 vídeos (o PC confere os vídeos)
 
 
 def candidatos(tk, dia, tarde):
@@ -92,7 +92,7 @@ def candidatos(tk, dia, tarde):
         if not os.path.exists(p):
             continue
         x = json.load(open(p))
-        if float(x.get('comissao_rs') or 0) < COMISSAO_MIN:  # a dona 08/12: nada abaixo de R$ 25
+        if float(x.get('comissao_rs') or 0) < COMISSAO_MIN:  # abaixo de R$ 10 nunca
             continue
         out.append({'itemId': i, 'link': x.get('link'), 'nome': x.get('nome', ''), 'comissao_rs': x.get('comissao_rs'),
                     'comissao_pct': x.get('comissao_pct'), 'pontos': x.get('pontos'), 'vendidos': x.get('vendidos'),
