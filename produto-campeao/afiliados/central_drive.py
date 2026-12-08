@@ -78,6 +78,9 @@ def semear(tk):
     pular(tk)
 
 
+COMISSAO_MIN = 25.0
+
+
 def candidatos(tk, dia, tarde):
     c, _ = central(tk)
     dd, mm = dia[8:10], dia[5:7]
@@ -89,6 +92,8 @@ def candidatos(tk, dia, tarde):
         if not os.path.exists(p):
             continue
         x = json.load(open(p))
+        if float(x.get('comissao_rs') or 0) < COMISSAO_MIN:  # a dona 08/12: nada abaixo de R$ 25
+            continue
         out.append({'itemId': i, 'link': x.get('link'), 'nome': x.get('nome', ''), 'comissao_rs': x.get('comissao_rs'),
                     'comissao_pct': x.get('comissao_pct'), 'pontos': x.get('pontos'), 'vendidos': x.get('vendidos'),
                     'vendas_dia': x.get('vendas_dia')})

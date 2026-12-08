@@ -132,6 +132,7 @@ def main():
     ap.add_argument("--preco-min", type=float, default=200)
     ap.add_argument("--max-vendidos", type=int, default=30)
     ap.add_argument("--nota-min", type=float, default=4.6)
+    ap.add_argument("--comissao-min", type=float, default=25)  # a dona 08/12: nada abaixo de R$ 25
     ap.add_argument("--palavras", default=str(BASE / "palavras.txt"))
     a = ap.parse_args()
 
@@ -181,6 +182,8 @@ def main():
         if ganho is None and vendidos < (3 if novo else 10):
             continue
         com = float(p["commission"] or 0)
+        if com < a.comissao_min:
+            continue
         n = min(com / 60, 1) * 3                                   # comissão em R$
         n += 2 if vendidos <= 300 else 1 if vendidos <= 1000 else 0  # pouco vendido = menos afiliados
         n += 1.5 if int(k) >= ITEM_ID_RECENTE else 0                # anúncio novo

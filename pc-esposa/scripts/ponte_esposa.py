@@ -230,6 +230,36 @@ def limpar_postados():
 
 # ------------------------------------------------------------------ Produção
 
+def _regua_producao():
+    """(comissão mínima, máx. vídeos do perfil ativo, dias de validade da aprovação). Piso fixo R$ 25 (a dona 08/12)."""
+    rg = ler(os.path.join(TABLET, 'afiliados', 'regua_filtro.json'), {})
+    pf = ler(os.path.join(TABLET, 'afiliados', 'perfis_filtro.json'), {})
+    ef = {**rg, **((pf.get('perfis') or {}).get(pf.get('perfil_ativo') or '') or {})}
+    try:
+        com = max(25.0, float(ef.get('comissao_min') or 0))
+    except Exception:
+        com = 25.0
+    try:
+        vid = int(ef.get('max_videos_aprovado', 3))
+    except Exception:
+        vid = 3
+    try:
+        dias = int(ef.get('dias_validade_aprovado', 3))
+    except Exception:
+        dias = 3
+    return com, vid, dias
+
+
+def _passa(com, com_min, videos, max_vid):
+    try:
+        if com in (None, '') or float(str(com).replace(',', '.')) < com_min:
+            return False
+    except Exception:
+        return False
+    n = re.findall(r'\d+', str(videos or '').replace('.', ''))
+    return not n or int(n[0]) <= max_vid  # "10+" conta como 10
+
+
 def aprovados_filtro():
     try:
         linhas = list(csv.DictReader(open(CONFERIDOS, encoding='utf-8-sig'), delimiter=';'))
@@ -251,9 +281,15 @@ def aprovados_filtro():
         feitos |= pular_afiliados.ids()
     except Exception as e:
         log(f'pular_afiliados.json não lido: {e!r}')
+    com_min, max_vid, dias = _regua_producao()
+    limite = (datetime.datetime.now() - datetime.timedelta(days=dias)).strftime('%Y-%m-%d')
     out = []
     for k, l in ult.items():
         if l.get('decisao') != 'aprovado' or k in env or k in feitos:
+            continue
+        # a dona 08/12: "muitos produtos com menos de 25 de comissão e com muitos vídeos" -> reconfere na hora
+        # com a régua ATUAL (aprovado de dias atrás tem vídeos e comissão velhos)
+        if (l.get('data') or '')[:10] < limite or not _passa(l.get('comissao_rs'), com_min, l.get('videos'), max_vid):
             continue
         if (tin.get(k) or {}).get('d') == 'nao':
             continue
@@ -437,10 +473,7 @@ def _candidatos_novos():
     except Exception:
         pass
     rg = ler(os.path.join(AFI, 'regua_filtro.json'), {})
-    try:
-        minimo = float(rg.get('comissao_min_taxa_alta') or rg.get('comissao_min') or 0)
-    except Exception:
-        minimo = 0
+    minimo = _regua_producao()[0]  # a dona 08/12: nada abaixo de R$ 25 nem vai para o filtro
     out = []
     for c in fila if isinstance(fila, list) else []:
         k = _id(c.get('itemId'))
