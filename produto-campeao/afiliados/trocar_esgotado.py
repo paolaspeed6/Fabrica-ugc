@@ -130,6 +130,36 @@ def links(saida, dia):
         print(doc, r['links']['A']['link'])
 
 
+def aplicar(saida, pasta_docs, ops_json):
+    """Monta as operações da página Postagens: volta os vídeos para "Para postar"
+    com o link do mesmo produto em outra loja e tira o produto dos esgotados.
+    Vídeo descartado ou já postado não volta."""
+    from datetime import datetime, timezone
+    agora = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+    res = json.load(open(saida))
+    ops = []
+    for doc, r in sorted(res.items()):
+        if not r.get('links'):
+            continue
+        d = json.load(open(os.path.join(pasta_docs, doc + '.json')))
+        d = d.get('data', d)
+        for x in d.get('posts') or []:
+            if x.get('status') in ('descartado', 'postado'):
+                continue
+            v = (x.get('versao') or 'A')[0].upper()
+            ln = (r['links'].get(v) or r['links']['A'])['link']
+            pid = x.pop('_id')
+            x.pop('descartado_em', None)
+            x.update(produto=d['produto'], dia=d.get('lote') or x.get('dia'), poster=d.get('poster') or x.get('poster'),
+                     link_produto=ln, status='pronto', liberado_em=agora,
+                     trocado_de=x.get('link_produto') or d.get('link_produto'),
+                     loja_nova=r['novo']['shopName'])
+            ops.append({'op': 'set', 'collection': 'posts', 'doc_id': pid, 'data': x})
+        ops.append({'op': 'delete', 'collection': 'esgotados', 'doc_id': doc})
+    json.dump(ops, open(ops_json, 'w'), ensure_ascii=False)
+    print(len(ops), 'operações ->', ops_json)
+
+
 if __name__ == '__main__':
     V.QUERY = BUSCA
     if sys.argv[1] == 'propor':
@@ -140,3 +170,5 @@ if __name__ == '__main__':
         propor(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == 'links':
         links(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == 'aplicar':
+        aplicar(sys.argv[2], sys.argv[3], sys.argv[4])
