@@ -81,10 +81,12 @@ def propor(pasta, saida):
         velho = set(VELHOS.get(doc, []))
         nodes = []
         for pg in (1, 2):
-            try:
-                nodes += V.chamar({'k': nome, 'p': pg}, ) ['nodes']  # noqa
-            except Exception:
-                break
+            for tent in range(3):
+                try:
+                    nodes += V.chamar({'k': nome, 'p': pg}, ) ['nodes']  # noqa
+                    break
+                except Exception:
+                    time.sleep(5)
         cand = []
         for n in nodes:
             i = str(n['itemId'])
