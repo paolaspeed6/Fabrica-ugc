@@ -2,6 +2,7 @@
 
 Antes de gastar
 - [ ] OK da dona no chat com teto em dólar (quantos produtos, custo por produto, total)
+- [ ] Pedido da Central: `python3 -I produto-campeao/afiliados/conferir_ordem.py <id do pedido>` e produzir SÓ os `aprovados` (a dona 09/12: comissão e estoque de agora na API, vídeos ≤ 3, R$ 10-25 só com 0 vídeos e 10+ vendas)
 - [ ] Tinder: produtos com status `produzindo` e campo `lote`
 - [ ] links.txt ("NN https://shopee.com.br/product/<loja>/<item>")
 - [ ] Fotos: `python3 -I produto-campeao/buscar_fotos.py <link> <lote>/pNN-fotos`
