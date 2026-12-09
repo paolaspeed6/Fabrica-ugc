@@ -58,6 +58,7 @@ REGUA.update((_PERFIS.get('perfis') or {}).get(PERFIL_NOME) or {})
 META_APROV = int(REGUA.get('meta_aprovados', 0) or 0)  # 0 = sem limite
 EXIGIR_V7 = bool(REGUA.get('exigir_venda_semana', False))
 MAX_APROV = int(REGUA.get('max_videos_aprovado', 4))
+MAX_APROV = min(MAX_APROV, 3)  # Paola 09/12: "quero que seja 3 vídeos" — teto duro, nenhum perfil passa disso
 MAX_PRIO = int(REGUA.get('max_videos_prioridade', 1))
 VIEWS_VENCEDOR = int(REGUA.get('views_video_vencedor', 10000))
 VENDAS_MIN = int(REGUA.get('vendas_min', 10))
@@ -703,12 +704,20 @@ def contar_videos(nome_print):
             parado = 0
             rolado += d
         vs = botoes_ver(im)
-        rastro.append((rolado, vs))
         try:
             # OCR só na faixa das views (à esquerda dos botões "Ver"): bem mais rápido que a tela toda
-            vw = views_da_tela(ocr(im.crop((0, 0, P['ver_x'][1] + 80, im.size[1]))), vs)
+            pal_v = ocr(im.crop((0, 0, P['ver_x'][1] + 80, im.size[1])))
+            vw = views_da_tela(pal_v, vs)
+            # Paola 09/12 (contagem menor que a real é inadmissível): 2º detector independente.
+            # Cada palavra "Ver" lida pelo OCR também é um vídeo; vale o que achar MAIS.
+            for p in pal_v:
+                yv = p[2] - 6
+                if p[0].lower() == 'ver' and TOPO + 2 < yv < FUNDO - 30 and not any(abs(yv - y) < 40 for y in vs):
+                    vs.append(yv)
+            vs.sort()
         except Exception:
             vw = {}
+        rastro.append((rolado, vs))
         for y in vs:
             pos = y + rolado
             if not any(abs(pos - t) < 40 for t in topos):
@@ -846,7 +855,7 @@ def conferir(link, tag, marcas):
     marca('afiliado')
     time.sleep(1.5)
     preco = None
-    secao, fim_pagina = None, False
+    secao, fim_pagina, viu_secao = None, False, False
     for rolagem in range(4):
         pal = ocr()
         lin = linhas(pal)
@@ -863,6 +872,8 @@ def conferir(link, tag, marcas):
             if y_pr is not None and y_af is not None:
                 r['nome'] = ' '.join(t for t, y in lin if y_pr + 20 < y < y_af - 10)
         s = next((p for p in pal if p[0] == 'Aprenda'), None)
+        if s or any('criadores' in t.lower() for t, _ in lin):
+            viu_secao = True
         if s:
             secao = s[2] + s[4] // 2
         fim_pagina = any(k in ' '.join(t for t, _ in lin) for k in ('mesma loja', 'similares'))
@@ -882,11 +893,18 @@ def conferir(link, tag, marcas):
         marca('lista')
         time.sleep(1.2)
         r['videos'] = contar_videos(f'{tag}_videos.png')
+        if r['videos'] == 0:  # Paola 09/12: a seção existe, então 0 é erro de leitura, nunca aprovação
+            raise Pular('lista de vídeos aberta, mas contei 0: confere de novo')
+        if len(VIEWS) > r['videos']:  # Paola 09/12: cada número de views lido é um vídeo; vale o maior
+            r['videos'] = len(VIEWS)
         if VIEWS:  # a régua de 10/11 usa views_max (vídeo vencedor)
             vv = sorted(VIEWS)
             r.update(views_max=vv[-1], views_mediana=vv[len(vv) // 2], views_total=sum(vv))
         r['print'] = os.path.join(PRINTS, f'{tag}_videos.png')
         marca('contagem')
+    elif viu_secao:
+        # Paola 09/12: a seção de vídeos apareceu (fora da faixa de toque): NUNCA vira 0 vídeos
+        raise Pular('vi a seção de vídeos mas não consegui abrir a lista: confere de novo')
     elif fim_pagina:
         r['videos'] = 0  # página toda carregada e sem a seção "Aprenda Com Outros Criadores"
     else:
@@ -966,6 +984,10 @@ def decidir_1011(r):
         return 'revisar', 'vídeos não contados'
     if v > MAX_APROV:
         return 'descarta', f'{f"{MAX_APROV + 1}+" if v > MAX_VIDEOS else v} vídeos (> {MAX_APROV})'
+    if com is not None and com < 25 and v > 0:  # Paola 08/12: R$ 10-25 só com 0 vídeos
+        return 'descarta', f'comissão R$ {com:.2f} (< 25) com {v} vídeo(s): só passa com 0 vídeos'.replace('.', ',')
+    if com is not None and com < 25 and vendas < 10:
+        return 'descarta', f'comissão R$ {com:.2f} (< 25) com só {vendas} vendas (precisa de 10+)'.replace('.', ',')
     vmax = _int(r.get('views_max'))
     if vmax is not None and vmax >= VIEWS_VENCEDOR:
         return 'descarta', f'já tem vídeo vencedor ({vmax} visualizações)'

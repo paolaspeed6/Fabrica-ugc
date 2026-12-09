@@ -176,3 +176,4 @@ Ela abria a "Conferência" fixada antiga (outro banco, sem os lotes novos) e ach
 - 21/11: a assinatura "Aguiiar Lar" saía cortada nas laterais; agora fica 120 px da borda esquerda e 200 px da direita (build_lux.py marca_on).
 
 - 08/12 (a dona): produto com R$ 10-15 de comissão e muitos vídeos não vende tão cedo. Regra: comissão ≥ R$ 25 e até 3 vídeos; de R$ 10 a 25 SÓ se estratégico (0 vídeos e vendendo); < R$ 10 nunca. Aprovação do filtro vale 3 dias (vídeos e comissão mudam). Código: varrer.py, central_drive.py, pc-esposa/scripts/ponte_esposa.py.
+- 09/12 (a dona): produto com mais de 3 vídeos não pode chegar na produção. Filtro do PC agora conta com 2 detectores, nunca dá 0 se viu a seção, teto duro de 3 vídeos (pedido no PEDIDOS_PC.md).
