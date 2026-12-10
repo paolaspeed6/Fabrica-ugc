@@ -240,7 +240,7 @@ def _regua_producao():
     except Exception:
         com = 25.0
     try:
-        vid = int(ef.get('max_videos_aprovado', 3))
+        vid = min(3, int(ef.get('max_videos_aprovado', 3)))  # Kevin 10/12: teto duro de 3, igual ao filtro
     except Exception:
         vid = 3
     try:
@@ -261,8 +261,10 @@ def _passa(com, com_min, videos, max_vid, vendas=None):
         n = re.findall(r'\d+', str(x or '').replace('.', ''))
         return int(n[0]) if n else None  # "10+" conta como 10
     v = num(videos)
+    if v is None:  # Kevin 10/12: vídeos não contados nunca entram (antes passava como se fosse bom)
+        return False
     if c >= com_min:
-        return v is None or v <= max_vid
+        return v <= max_vid
     return c >= 10 and v == 0 and (num(vendas) or 0) >= 10
 
 def aprovados_filtro():
