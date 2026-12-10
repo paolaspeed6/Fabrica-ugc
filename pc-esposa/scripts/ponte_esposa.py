@@ -288,13 +288,16 @@ def aprovados_filtro():
         log(f'pular_afiliados.json não lido: {e!r}')
     com_min, max_vid, dias = _regua_producao()
     limite = (datetime.datetime.now() - datetime.timedelta(days=dias)).strftime('%Y-%m-%d')
+    # a dona 10/12: "apague todos os produtos da Central pra uma nova busca" -> zera a fila SEM apagar o histórico:
+    # só entra o que o filtro aprovar depois de `desde` (Central Esposa/fila_desde.json, gravado pela nuvem)
+    desde = str((ler(os.path.join(c, 'fila_desde.json'), {}) if c else {}).get('desde') or '')
     out = []
     for k, l in ult.items():
         if l.get('decisao') != 'aprovado' or k in env or k in feitos:
             continue
         # a dona 08/12: "muitos produtos com menos de 25 de comissão e com muitos vídeos" -> reconfere na hora
         # com a régua ATUAL (aprovado de dias atrás tem vídeos e comissão velhos)
-        if (l.get('data') or '')[:10] < limite or not _passa(l.get('comissao_rs'), com_min, l.get('videos'), max_vid, l.get('vendas')):
+        if (l.get('data') or '')[:10] < limite or (l.get('data') or '')[:16] < desde[:16] or not _passa(l.get('comissao_rs'), com_min, l.get('videos'), max_vid, l.get('vendas')):
             continue
         if (tin.get(k) or {}).get('d') == 'nao':
             continue
