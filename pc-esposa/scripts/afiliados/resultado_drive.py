@@ -19,7 +19,12 @@ def _valida_desde():
         return '2026-12-09 18:46'
 
 
+DESLIGADO = True  # Kevin 10/12: "não uso mais o Tinder": a API vai direto para o filtro. Nada é enviado ao Tinder.
+
+
 def exportar(forcar=False):
+    if DESLIGADO:
+        return
     if not forcar and time.time() - _ult[0] < 60:  # no máximo 1 vez por minuto
         return
     _ult[0] = time.time()

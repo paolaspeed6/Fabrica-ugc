@@ -4,7 +4,7 @@ Responda sempre em português do Brasil, curto e simples, um passo por vez (a do
 
 Esta fábrica faz duas coisas:
 1. **Editar** os takes que a dona manda (Veo/Hailuo), nos 3 layouts DELA: `MODELO_DE_CRIACAO.md`.
-2. **Criar do zero** (método do kit, a mesma fábrica do Kevin): Tinder de produtos → fotos do anúncio → setor de qualidade →
+2. **Criar do zero** (método do kit, a mesma fábrica do Kevin): ~~Tinder~~ (Kevin 10/12: Tinder REMOVIDO; produtos vêm da varredura → filtro do celular no PC → botão "Iniciar produção", ver `pc-esposa/PEDIDOS_PC.md`) → fotos do anúncio → setor de qualidade →
    imagens (Nano Banana) e clipes (Seedance/Veo) na WaveSpeed → edição nos layouts DELA → Conferência → Drive → Postagens → Reels automáticos.
 
 ## Modelo de cada conversa (a dona, 28/10: "Opus na produção, Sonnet nos agentes")

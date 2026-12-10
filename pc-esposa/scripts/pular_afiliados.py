@@ -23,7 +23,13 @@ def _item(x):
 def ids():
     """Conjunto de ids (parte depois do ponto). Se o arquivo faltar, devolve vazio e avisa em erro()."""
     d = json.load(open(ARQ, encoding='utf-8-sig'))
-    return {_item(x) for k in CHAVES for x in d.get(k, [])}
+    s = {_item(x) for k in CHAVES for x in d.get(k, [])}
+    try:  # Kevin 10/12: o que ela já pediu para produzir (botão "Iniciar produção") também nunca volta ao filtro
+        o = json.load(open(_os.path.join(_os.path.dirname(ARQ), 'ordem_producao.json'), encoding='utf-8-sig'))
+        s |= {_item(i.get('itemId')) for p in o.get('pedidos', []) for i in p.get('itens', []) if i.get('itemId')}
+    except Exception:
+        pass
+    return s
 
 
 def tirar(itens, log=print):
