@@ -9,7 +9,10 @@ set DEST=C:\horst\tablet
 for /f %%T in ('powershell -NoProfile -Command "Get-Date -Format yyyyMMdd_HHmm"') do set CARIMBO=%%T
 echo.
 echo [1/6] Baixando o codigo novo (git pull)...
-git -C "%REPO%" pull
+rem PC Paola 10/12: o Git do winget nao fica no PATH; usa o caminho direto se precisar
+set GIT=git
+where git >nul 2>&1 || set "GIT=C:\Program Files\Git\cmd\git.exe"
+"%GIT%" -C "%REPO%" pull
 if errorlevel 1 (
   echo.
   echo ERRO no git pull. Tire um print desta janela e mande no chat.
