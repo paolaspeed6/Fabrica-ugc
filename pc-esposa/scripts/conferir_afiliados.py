@@ -362,7 +362,24 @@ def secao_videos(pal, im=None):
     if viu:
         return viu, y
     im = im or ps.print_tela()
-    return achar(ocr(im.resize((im.size[0] * 3 // 2, im.size[1] * 3 // 2))), 1.5)
+    viu, y = achar(ocr(im.resize((im.size[0] * 3 // 2, im.size[1] * 3 // 2))), 1.5)
+    if viu:
+        return viu, y
+    # Kevin 10/12 (roçadeira: título não lido nem ampliado 2x na tela inteira). Lido em FAIXA pequena, o OCR lê.
+    # A seção fica logo abaixo de "N Afiliados promoveram": lê essa faixa; sem essa linha na tela, varre em faixas.
+    def faixa(y0, y1):
+        f = im.crop((0, max(0, y0), im.size[0], min(im.size[1], y1)))
+        for t, yy in linhas(ocr(f.resize((f.size[0] * 2, f.size[1] * 2)))):
+            if 'prenda' in t or 'riadores' in t.lower():
+                return max(0, y0) + yy // 2 + 12
+        return None
+    ya = next((yy for t, yy in linhas(pal) if 'romoveram' in t or 'filiados' in t), None)
+    faixas = [(ya + 30, ya + 170)] if ya is not None else [(y0, y0 + 120) for y0 in range(150, im.size[1] - 200, 100)]
+    for y0, y1 in faixas:
+        yy = faixa(y0, y1)
+        if yy is not None:
+            return True, yy
+    return False, None
 
 
 def linhas(pal):
