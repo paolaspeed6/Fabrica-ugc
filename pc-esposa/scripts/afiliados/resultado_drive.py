@@ -28,7 +28,7 @@ def exportar(forcar=False):
     r = {}
     desde = _valida_desde()
     for l in csv.DictReader(open(CSV, encoding='utf-8-sig'), delimiter=';'):
-        d, i = (l.get('decisao') or ''), (l.get('itemId') or '').strip()
+        d, i = (l.get('decisao') or ''), (l.get('itemId') or '').strip().split('.')[-1]  # "loja.item" = "item"
         if not (i and d in ('aprovado', 'descarta', 'revisar')):
             continue
         v, p = (l.get('videos') or '').strip(), l.get('prioridade') or ''

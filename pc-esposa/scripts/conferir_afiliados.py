@@ -347,6 +347,23 @@ def ocr(im=None):
     return out
 
 
+def secao_videos(pal, im=None):
+    """(viu, y) da seção "Aprenda Com Outros Criadores". Kevin 10/12: na tela do POCO (720 px) o OCR do
+    Windows NÃO lê esse título no tamanho normal (o carregador AUXOM saiu "0 vídeos" com 3 vídeos na tela).
+    Se não achar, lê de novo a tela ampliada 1,5x (aí lê) e devolve o y na escala da tela."""
+    def achar(p_, esc):
+        s = next((p for p in p_ if p[0].lower().startswith('aprenda')), None)
+        if s:
+            return True, int((s[2] + s[4] // 2) / esc)
+        ln = next((y for t, y in linhas(p_) if 'criadores' in t.lower()), None)
+        return (True, int(ln / esc) + 10) if ln is not None else (False, None)
+    viu, y = achar(pal, 1)
+    if viu:
+        return viu, y
+    im = im or ps.print_tela()
+    return achar(ocr(im.resize((im.size[0] * 3 // 2, im.size[1] * 3 // 2))), 1.5)
+
+
 def linhas(pal):
     """[(texto da linha, y)] em ordem de cima para baixo."""
     por = {}
@@ -857,7 +874,8 @@ def conferir(link, tag, marcas):
     preco = None
     secao, fim_pagina, viu_secao = None, False, False
     for rolagem in range(4):
-        pal = ocr()
+        im_af = ps.print_tela()
+        pal = ocr(im_af)
         lin = linhas(pal)
         if r.get('afiliados') is None:
             r['afiliados'] = antes_de(pal, 'Afiliados')
@@ -871,17 +889,28 @@ def conferir(link, tag, marcas):
             y_af = next((y for t, y in lin if 'Afiliados' in t), None)
             if y_pr is not None and y_af is not None:
                 r['nome'] = ' '.join(t for t, y in lin if y_pr + 20 < y < y_af - 10)
-        s = next((p for p in pal if p[0] == 'Aprenda'), None)
-        if s or any('criadores' in t.lower() for t, _ in lin):
+        viu, y_s = secao_videos(pal, im_af)
+        if viu:
             viu_secao = True
-        if s:
-            secao = s[2] + s[4] // 2
+            secao = y_s
         fim_pagina = any(k in ' '.join(t for t, _ in lin) for k in ('mesma loja', 'similares'))
         if (secao and P['secao_y'][0] < secao < P['secao_y'][1]) or fim_pagina:
             break
         ps.sh(f"input swipe {P['sw_af']}")
         time.sleep(1.5)
         secao = None
+    if fim_pagina and not viu_secao and not (secao and P['secao_y'][0] < secao < P['secao_y'][1]):
+        # Kevin 10/12 (carregador AUXOM aprovado com "0 vídeos" e 3 vídeos na tela): a rolagem passou
+        # o título da seção sem o OCR ler. Antes de dizer 0, volta a página para cima e procura de novo.
+        x1, y1, x2, y2, t = P['sw_af'].split()
+        for _ in range(3):
+            ps.sh(f"input swipe {x2} {y2} {x1} {y1} {t}")
+            time.sleep(1.5)
+            im_af = ps.print_tela()
+            viu, y_s = secao_videos(ocr(im_af), im_af)
+            if viu:
+                viu_secao, secao = True, y_s
+                break
     nome_print = f'{tag}_afiliado.png'
     ps.print_tela(nome_print)
     r['print'] = os.path.join(PRINTS, nome_print)
@@ -1202,7 +1231,8 @@ def completar_recentes(r):
 def ler_entrada(caminho):
     texto = open(caminho, encoding='utf-8-sig').read().strip()
     if texto.startswith('['):
-        return [{'itemId': str(i.get('itemId') or i.get('item_id') or ''), 'link': i['link'], 'nome': i.get('nome', '')}
+        # Kevin 10/12: guarda v7, primeira_vez e comissão da busca (antes só itemId/link/nome e o v7 nunca chegava)
+        return [{**i, 'itemId': str(i.get('itemId') or i.get('item_id') or ''), 'link': i['link'], 'nome': i.get('nome', '')}
                 for i in json.loads(texto) if i.get('link')]
     return [{'itemId': '', 'link': l.strip()} for l in texto.splitlines() if l.strip().startswith('http')]
 
@@ -1400,6 +1430,10 @@ def main():
                         r['v7'] = it['v7']
                     if not r.get('primeira_vez') and it.get('primeira_vez'):
                         r['primeira_vez'] = it['primeira_vez']
+                    if r.get('comissao_rs') in (None, '') and it.get('comissao_rs') not in (None, ''):
+                        r['comissao_rs'] = it['comissao_rs']  # Kevin 10/12: OCR não leu: vale a da busca (API)
+                        if r.get('comissao_pct') in (None, ''):
+                            r['comissao_pct'] = it.get('comissao_pct')
                     r['decisao'], r['motivo'] = r.pop('decisao_pronta', None) or decidir(r)
                     break
                 except Pular as e:

@@ -245,7 +245,9 @@ def main():
         n_lote += 1
         arq = os.path.join(PASTA, f'lote_cand_{ID_APARELHO}_{n_lote:02d}.json')
         json.dump([{'itemId': c['itemId'], 'link': c['link'], 'nome': c.get('nome', ''), 'v7': c.get('v7'),
-                    'primeira_vez': c.get('primeira_vez')} for c in resto[:LOTE]],
+                    'primeira_vez': c.get('primeira_vez'),
+                    # Kevin 10/12: comissão da busca (API) para quando o OCR não lê na tela
+                    'comissao_rs': c.get('comissao_rs'), 'comissao_pct': c.get('comissao_pct')} for c in resto[:LOTE]],
                   open(arq, 'w', encoding='utf-8'), ensure_ascii=False)
         log(f'{ID_APARELHO} lote {n_lote}: {min(LOTE, len(resto))} produtos (faltam {len(resto)}; aprovados hoje {qtd})')
         esperar_tablet()
