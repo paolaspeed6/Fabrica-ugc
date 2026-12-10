@@ -42,7 +42,7 @@ TMP_OCR = os.path.join(PASTA, f'_ocr_{ID_APARELHO}.png')  # 1 por aparelho: comp
 LOCK_FILA = os.path.join(BASE, 'rodar_fila.lock')
 CARDS = os.path.join(BASE, 'central', 'cards.json')
 CAMPOS = ['data', 'itemId', 'link', 'nome', 'vendas', 'afiliados', 'videos', 'comissao_rs',
-          'comissao_pct', 'print', 'decisao', 'motivo', 'segundos', 'prioridade', 'v7', 'primeira_vez', 'nossos_videos', 'views_max', 'views_mediana', 'views_total', 'v3', 'aparelho', 'zero_videos']  # novas colunas sempre no fim
+          'comissao_pct', 'print', 'decisao', 'motivo', 'segundos', 'prioridade', 'v7', 'primeira_vez', 'nossos_videos', 'views_max', 'views_mediana', 'views_total', 'v3', 'aparelho', 'zero_videos', 'estoque']  # novas colunas sempre no fim
 # Régua (Kevin 10/11): limites em afiliados\regua_filtro.json, fácil de mudar
 try:
     REGUA = json.load(open(os.path.join(PASTA, 'regua_filtro.json'), encoding='utf-8-sig'))
@@ -97,6 +97,7 @@ PERFIS = {
         painel_branco=(360, 790), painel_creme=(600, 980), painel_zap=(105, 1117), faixa=(380, 955), faixa_y=(900, 1010),
         af_branco=(200, 1425), af_laranja=(400, 1430), af_dir=(700, 1490), af_nao=(330, 1430),
         lista_branco=(400, 118), lista_vermelho=(660, 108), compartilhar=(496, 130),
+        carrinho=(272, 1460),  # 10/12: ícone do carrinho (+) da página completa: só ABRE a folha para ler o estoque
         topo=170, fundo=1515, ver_x=(220, 420), topo_ver=(372, 392), chevron_x=687, secao_y=(150, 1400),
         sw_af='360 1200 360 550 900', sw_af1='360 1200 360 450 900', sw_lista='360 1250 360 650 1500',
         sw_topo='360 450 360 1350 300', espera_scroll=1.0, espera_fim=1.2),
@@ -751,6 +752,54 @@ def contar_videos(nome_print):
     return len(topos)
 
 
+ESTOQUE_MIN = 20  # a dona 09/12 (teste, Kevin 10/12): estoque < 20 = descarta
+
+
+def ler_estoque():
+    """A dona 09/12: lê o estoque antes de produzir. Toca SÓ no ícone do carrinho (+) da página completa, que abre
+    a folha de escolha ("Estoque: N"), lê e fecha com VOLTAR. NUNCA toca em nada dentro da folha (cor, quantidade,
+    "Adicionar ao Carrinho"): nada vai para o carrinho. Devolve N (0 = esgotado) ou None se não leu."""
+    if not P.get('carrinho'):
+        return None
+    # 10/12 (erro grave no teste): em produto SEM variações o ícone do carrinho ADICIONA DIRETO (foram para o
+    # carrinho dela o carregador AUXOM e um colchão; tirados à mão). Só toca se a página mostra "Variações"
+    # (aí abre a folha de escolha). Na dúvida NÃO toca: estoque fica "não lido".
+    im = ps.print_tela()
+    txt = ' '.join(t for t, _ in linhas(ocr(im))) + ' ' + ' '.join(t for t, _ in linhas(ocr(im.resize((im.size[0] * 3 // 2, im.size[1] * 3 // 2)))))
+    if not re.search(r'\d+\s+Varia[çc][õo]es', txt):
+        return None
+    ps.sh(f"input tap {P['carrinho'][0]} {P['carrinho'][1]}")
+    est, folha, fim = None, False, time.time() + 7
+    while time.time() < fim:
+        time.sleep(1.2)
+        im = ps.print_tela()
+        for esc in (1, 1.5):  # o OCR do POCO às vezes só lê ampliado
+            alvo = im if esc == 1 else im.resize((int(im.size[0] * esc), int(im.size[1] * esc)))
+            txt = [t for t, _ in linhas(ocr(alvo))]
+            if any(k in t for t in txt for k in ('stoque', 'Quantidade', 'Adicionar ao Carrinho')):  # só textos da folha
+                folha = True
+            for t in txt:
+                m = re.search(r'[Ee]stoque\s*:?\s*([\d][\d .]*)', t) or re.search(r'([\d][\d .]*)\s*disponíve', t) \
+                    or re.search(r'[Rr]estam\s*([\d][\d .]*)', t)
+                if m:
+                    n = re.sub(r'\D', '', m.group(1))
+                    if n:
+                        est = max(est or 0, int(n))
+                elif folha and 'sgotad' in t:
+                    est = est or 0
+            if est is not None:
+                break
+        if est is not None:
+            break
+    if folha:
+        ps.sh('input keyevent KEYCODE_BACK')  # fecha a folha (sem tocar em nada dela)
+        time.sleep(1.2)
+    if not esperar(pagina_completa, 8):
+        raise Pular('folha do estoque não fechou (nada foi adicionado ao carrinho)')
+    log(f'    estoque: {est if est is not None else "não lido"}')
+    return est
+
+
 # ---------------- um produto ----------------
 
 def acordado():
@@ -828,6 +877,7 @@ def conferir(link, tag, marcas):
     if not esperar(lambda i: pagina_completa(i) and (foto_carregada(i) or icones_carregados(i)), 20):
         raise Pular('página completa não terminou de carregar')
     marca('produto')
+    r['estoque'] = ler_estoque()
 
     # Compartilhar -> painel com a faixa da comissão
     time.sleep(1.5)
@@ -971,7 +1021,13 @@ def regua_nova(r):
 
 def decidir(r):
     if regua_nova(r):
-        return decidir_1011(r)
+        est = _int(r.get('estoque'))
+        if est is not None and est < ESTOQUE_MIN:  # a dona 09/12 (teste 10/12)
+            return ('descarta', 'esgotado (estoque 0)') if est == 0 else ('descarta', f'pouco estoque ({est} < {ESTOQUE_MIN})')
+        d, m = decidir_1011(r)
+        if d == 'aprovado' and est is None and P.get('carrinho'):
+            m += ' · estoque não lido'
+        return d, m
     return decidir_0511(r)
 
 
