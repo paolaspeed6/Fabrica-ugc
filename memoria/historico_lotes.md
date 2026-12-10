@@ -3,6 +3,12 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 10/12 A (10/12; pedido 20261210-163048 do botão da Central do PC, teto US$ 9; trabalhos p655-p664)
+- 15 aprovados no conferir_ordem; 30 vídeos na Conferir (10 produtos, 1012A-02..14) + 1 cartão resgate (p05 cadeira tricô: Sonnet reprovou as 3 cenas, encosto prata e trama fechada). US$ 3,70 (53 imagens + 16 clipes); saldo WaveSpeed 49,32 -> 45,60.
+- Pulados pelo Fichador antes de gastar: p01 ventilador combo 4 (só colagem e fotos com pessoas), p12 cama McQueen (personagem Disney/Pixar), p13 kit 40 copos personalizados (logo de terceiro, kit de 40, copo de bebida), p15 cadeira suspensa de trabalho em altura (arte de propaganda, só faz sentido com pessoa).
+- Sem cena aprovada (sem_cena, com aviso): p03 tapete e p14 bicicleta (borda, 2x).
+- Fiscal final: 24 OK, 6 AVISO (p02 xícaras esmalte mais bege; p04 rack portas mais creme), 0 descartar. Avisos nos cartões.
+
 ## Lista 29/11 A (29/11; pedido 20261128-183130 do botão da Central do PC, teto US$ 9; trabalhos p642-p654)
 - 39 vídeos na Conferir (13 produtos, 2911A-01..15), US$ 4,29 pelo saldo WaveSpeed (54,31 -> 50,03; gasto.json marca 4,62 porque conta 6 chamadas do p03 que deram erro 400). Pulados: p11 arranhador (gatos em todas as fotos, modelos misturados), p12 radiador Gol (peça de carro).
 - p03 gaiola: refs_variante.py tirou as 2 refs (comparou com a foto 01, que não era ref) -> fotos_ref vazio -> HTTP 400 "images required". Corrigido à mão (só 02) e gerado de novo. Gaiola vazia.
