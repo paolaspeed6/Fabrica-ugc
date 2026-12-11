@@ -32,7 +32,8 @@ Atualizado: 2026-11-15 (Lista 15/11 A entregue). Histórico completo: memoria/hi
 - Tinder: https://claude.ai/artifact/U1eK13L3ufz213GvJcXkni
 - Jogo (Reino Encantado): https://claude.ai/artifact/XZAgnZ6G94M1vYAqo8hFAd
 
-## Estado atual (10/12)
+## Estado atual (11/12)
+- Lista 11/12 A (pedido 20261208-130309): 24 vídeos na Conferir (8 produtos, 1112A, p665-p672), US$ 2,97 de 9; pulados p02/p08 radiadores, p07 carretilha, p04 sapateira (1 foto). Fiscal final 18 OK, 6 AVISO. Saldo WaveSpeed US$ 42,65. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 10/12 A (pedido 20261210-163048): 30 vídeos na Conferir (10 produtos, 1012A, p655-p664) + resgate p05, US$ 3,70 de 9; pulados p01, p12, p13, p15. Fiscal final 24 OK, 6 AVISO. Saldo WaveSpeed US$ 45,60. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 28/11 B: 36 vídeos na Conferir (12 produtos, 2811B), US$ 4,12; pulados p06, p13, p14. Fiscal final 36 OK. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 27/11 B (pedido da Central do PC 20261127-161944): 36 vídeos na Conferir (12 produtos, 2711B, p604-p615), US$ 4,12 de 9; pulados p06, p07, p08. Fiscal final: 23 OK, 13 AVISO. Saldo WaveSpeed US$ 12,71. Detalhe: memoria/historico_lotes.md (topo).

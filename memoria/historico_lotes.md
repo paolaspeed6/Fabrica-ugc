@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 11/12 A (11/12; pedido 20261208-130309 do botão da Central do PC, teto US$ 9; trabalhos p665-p672)
+- 12 aprovados no conferir_ordem; a dona tirou os 2 radiadores (p02, p08) e a carretilha (p07). Fichador pulou p04 banco sapateira (1 foto só, manta cobrindo a ponta).
+- 24 vídeos na Conferir (8 produtos, 1112A-01..12). US$ 2,97 (saldo 45,60 -> 42,65).
+- p03 pendente e p09 poltrona: foto 01 suja (texto/pessoa), refs 05. p10 gaiola: Fichador recortou a foto 03 (03c.jpg) sem aves/ração; as 3 cenas reprovadas 2x (borda/teto), montada com aviso (sem_cena). Fiscal Sonnet reprovou p01B (portas trocadas, divisória no nicho).
+- Fiscal final: 18 OK, 6 AVISO (p01 armário creme em vez de branco; p12 tecido mais escuro), 0 descartar. Avisos nos cartões.
+- Fichador 2 gravou pNN-textos.json embrulhado em {"pNN": ...}: textos.py quebrou (KeyError leg_r); desembrulhado à mão.
+
 ## Lista 10/12 A (10/12; pedido 20261210-163048 do botão da Central do PC, teto US$ 9; trabalhos p655-p664)
 - 15 aprovados no conferir_ordem; 30 vídeos na Conferir (10 produtos, 1012A-02..14) + 1 cartão resgate (p05 cadeira tricô: Sonnet reprovou as 3 cenas, encosto prata e trama fechada). US$ 3,70 (53 imagens + 16 clipes); saldo WaveSpeed 49,32 -> 45,60.
 - Pulados pelo Fichador antes de gastar: p01 ventilador combo 4 (só colagem e fotos com pessoas), p12 cama McQueen (personagem Disney/Pixar), p13 kit 40 copos personalizados (logo de terceiro, kit de 40, copo de bebida), p15 cadeira suspensa de trabalho em altura (arte de propaganda, só faz sentido com pessoa).
