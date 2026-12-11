@@ -161,6 +161,12 @@ def carregar_cand():
             f.write('itemId;comissao_rs\n' + ''.join(f'{c["itemId"]};{c["comissao_rs"]}\n' for c in baixos))
         log(f'{len(baixos)} candidatos pulados por comissão < R$ {minimo:.0f} (pulados_comissao.txt)')
     cand = [c for c in cand if c not in baixos]
+    # a dona 11/12: só abre no celular quem vendeu no último mês (histórico da varredura, vendas_mes.py);
+    # sem histórico fica na fila e entra quando a varredura trouxer a venda
+    antes = len(cand)
+    cand = [c for c in cand if (_c.vendas_mes(c.get('itemId')) or 0) > 0]
+    cand.sort(key=lambda c: -(_c.vendas_mes(c.get('itemId')) or 0))  # quem mais vendeu no mês primeiro
+    log(f'{antes - len(cand)} candidatos sem venda comprovada no último mês ficaram de fora; {len(cand)} com venda')
     import pular_afiliados
     return pular_afiliados.tirar(cand, log)  # produzidos, tinder, esposa, reaprovados (lista no Drive)
 
@@ -187,6 +193,13 @@ def main():
         ponte_candidatos.importar()
     except Exception as e:
         log(f'(ponte do Drive falhou: {e!r})')
+    try:  # a dona 11/12: vendas do último mês (fotos da varredura no GitHub) antes de decidir
+        import vendas_mes
+        vendas_mes.gerar()
+        import conferir_afiliados as _cv
+        _cv._VR = None
+    except Exception as e:
+        log(f'(vendas do mês não atualizadas: {e!r})')
     reclassificar()
     cand = carregar_cand()
     mtime_lista = os.path.getmtime(FILA_LOCAL if os.path.exists(FILA_LOCAL) else LISTA)

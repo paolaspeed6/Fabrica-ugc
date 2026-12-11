@@ -1010,18 +1010,27 @@ def conferir(link, tag, marcas):
 
 VENDAS_RECENTES = next((f'{l}:\\{r}\\Central Esposa\\vendas_recentes.json' for l in 'GHIJKLMNOPQRSTUVWXYZDEF' for r in ('Meu Drive', 'My Drive')
                  if __import__('os').path.isdir(f'{l}:\\{r}\\Central Esposa')), r'G:\Meu Drive\Central Esposa\vendas_recentes.json')  # Paola: letra do Drive automática  # Drive sincronizado no PC
+VENDAS_LOCAL = r'C:\horst\tablet\afiliados\vendas_recentes.json'
 _VR = None
+
+
+def vendas_mes(item):
+    """Vendas nos últimos 30 dias pelo histórico da varredura (None = sem histórico)."""
+    vr = vendas_recentes(item)
+    return vr[4] if vr and len(vr) > 4 else None
 
 
 def vendas_recentes(item):
     """(total, v7, v3, primeira_vez) das varreduras diárias, pelo itemId (sem o shopid), ou None."""
     global _VR
     if _VR is None:
-        try:
-            _VR = json.load(open(VENDAS_RECENTES, encoding='utf-8')).get('itens', {})
-        except Exception as e:
-            log(f'  vendas_recentes.json não lido: {e}')
-            _VR = {}
+        _VR = {}
+        for arq in (VENDAS_LOCAL, VENDAS_RECENTES):  # a dona 11/12: gerado por afiliados\vendas_mes.py
+            try:
+                _VR = json.load(open(arq, encoding='utf-8')).get('itens', {})
+                break
+            except Exception as e:
+                log(f'  {arq} não lido: {e}')
     chave = str(item or '').split('.')[-1]
     return _VR.get(chave)
 
@@ -1041,7 +1050,19 @@ def decidir(r):
         est = _int(r.get('estoque'))
         if est is not None and est < ESTOQUE_MIN:  # a dona 09/12 (teste 10/12)
             return ('descarta', 'esgotado (estoque 0)') if est == 0 else ('descarta', f'pouco estoque ({est} < {ESTOQUE_MIN})')
-        d, m = decidir_1011(r)
+        # a dona 11/12: "preciso que os produtos tenham vendas recentes... pelo menos vendas no último mês".
+        # Fonte: histórico da varredura (vendas_mes.py). Sem histórico = não comprovado = não vai para a Produção.
+        v30 = vendas_mes(r.get('itemId'))
+        if v30 is None:
+            return 'revisar', 'sem histórico de vendas do último mês'
+        if v30 <= 0:
+            return 'descarta', 'sem vendas no último mês'
+        r2 = dict(r)
+        if _int(r2.get('v7')) == 0:  # parado na semana, mas vendeu no mês: vale a regra do mês
+            r2['v7'] = ''
+        d, m = decidir_1011(r2)
+        if d == 'aprovado':
+            m = m.replace(' · sem dado da semana', '') + f' · {v30} vendas no último mês'
         if d == 'aprovado' and est is None and P.get('carrinho'):
             m += ' · estoque não lido'
         return d, m

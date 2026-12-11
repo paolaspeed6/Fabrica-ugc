@@ -26,3 +26,6 @@ done
 [ -f $L/conferir_produto.py ] && python3 -I $L/conferir_produto.py $L | tail -20   # K31 (15/11): produto diferente da foto 01 vira aviso na Conferir
 python3 $R/video-teste/drive_backup.py $L/final --dia $DIA | tail -2
 cd $L && python3 -I conferencia.py "$NOME" $DIA | tail -1; echo "ENTREGUES=$n"
+# a dona 11/12: a Lista 10/12 A foi só para a Postagens e não apareceu na aba Conferir da Central do PC.
+# Toda entrega vai TAMBÉM para Central Esposa/conferir no Drive (a Central do PC lê de lá).
+python3 -I $R/produto-campeao/afiliados/central_drive.py conferir "$PWD" | tail -1
