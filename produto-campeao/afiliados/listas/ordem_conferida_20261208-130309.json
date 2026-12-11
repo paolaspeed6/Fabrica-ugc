@@ -38,7 +38,7 @@
    "data": "2026-11-28 20:30",
    "motivo": "2 vídeos, 28 vendas · sem dado da semana",
    "comissao_api": 37.4101,
-   "vendas_api": 4
+   "vendas_api": 5
   },
   {
    "itemId": "58255331772",
@@ -51,7 +51,7 @@
    "data": "2026-11-28 20:22",
    "motivo": "2 vídeos, 36 vendas · sem dado da semana",
    "comissao_api": 50.4,
-   "vendas_api": 12
+   "vendas_api": 13
   },
   {
    "itemId": "23094749914",
@@ -77,7 +77,7 @@
    "data": "2026-11-28 20:14",
    "motivo": "3 vídeos, 13 vendas · sem dado da semana",
    "comissao_api": 53.1962,
-   "vendas_api": 5
+   "vendas_api": 4
   },
   {
    "itemId": "58206327000",
@@ -103,7 +103,7 @@
    "data": "2026-11-28 20:01",
    "motivo": "0 vídeos, 12 vendas · sem dado da semana · prioridade (<= 1 vídeo)",
    "comissao_api": 28.7144,
-   "vendas_api": 8
+   "vendas_api": 9
   },
   {
    "itemId": "23894229409",
@@ -128,8 +128,8 @@
    "comissao_rs": "",
    "data": "2026-11-28 19:50",
    "motivo": "3 vídeos, 16 vendas · sem dado da semana",
-   "comissao_api": 32.4,
-   "vendas_api": 22
+   "comissao_api": 31.984,
+   "vendas_api": 23
   },
   {
    "itemId": "58214072905",
@@ -184,8 +184,8 @@
    "data": "2026-11-28 20:10",
    "motivo": "0 vídeos, 22 vendas · sem dado da semana · prioridade (<= 1 vídeo)",
    "comissao_api": 13.7048,
-   "vendas_api": 6,
-   "motivo_fora": "comissão R$ 13.70 (< 25) com só 6 vendas"
+   "vendas_api": 5,
+   "motivo_fora": "comissão R$ 13.70 (< 25) com só 5 vendas"
   },
   {
    "itemId": "58219420145",
@@ -198,7 +198,7 @@
    "data": "2026-11-28 19:54",
    "motivo": "2 vídeos, 25 vendas · sem dado da semana",
    "comissao_api": 21.1055,
-   "vendas_api": 21,
+   "vendas_api": 25,
    "motivo_fora": "comissão R$ 21.11 (< 25) com 2 vídeo(s)"
   }
  ]
