@@ -439,7 +439,7 @@ function montaForm(){
   // a dona 25/11: escolher quantos criativos produzir (1 a 5); cada um abre com um vídeo diferente
   // a dona 25/11: título do produto escrito por ela (o Claude não inventa nome)
   const titW=el("label","gsel"); titW.append(el("span",null,"✍️ Título do vídeo (obrigatório)"));
-  const titulo=el("input"); titulo.type="text"; titulo.maxLength=18; titulo.placeholder="Ex.: Salto Anos 2000 (até 18 letras)"; titW.append(titulo);
+  const titulo=el("input"); titulo.type="text"; titulo.maxLength=24; titulo.placeholder="Ex.: Salto Anos 2000 (até 18 letras)"; titW.append(titulo);
   const qtdW=el("label","gsel"); qtdW.append(el("span",null,"🎬 Quantos vídeos produzir?"));
   const qtd=el("select"); [5,4,3,2,1].forEach(n=>qtd.append(new Option(n+(n==1?" vídeo":" vídeos"),String(n)))); qtdW.append(qtd);
   const calcadoEscolhido=()=>tipo.value==="__outro"?outroNome.value.trim():tipo.value;
@@ -616,7 +616,8 @@ $("#t-conf").onclick=()=>{aba="conf";escolheu=true;render();}; $("#t-fazer").onc
   ouvir("ativos",P.where("status","not-in",["postado","descartado"]),P.where("status","==","pronto").limit(120));
   ouvir("postados",P.where("status","==","postado").limit(200),P.where("status","==","postado").limit(60));
   ouvir("descartados",P.where("status","==","descartado").limit(100),P.where("status","==","descartado").limit(30));
-  db.collection("conferir").onSnapshot(s=>{ conferir=s.docs.map(d=>({...d.data(),_id:d.id})); render(); }, ()=>{});
+  // 12/12: a coleção conferir ficou grande demais para ouvir inteira (aba Conferir vinha vazia); agora ouve só o que falta decidir
+  db.collection("conferir").where("status","in",["pendente","editar","editando","resgatar"]).onSnapshot(s=>{ conferir=s.docs.map(d=>({...d.data(),_id:d.id})); render(); }, ()=>{ db.collection("conferir").where("status","==","pendente").limit(60).onSnapshot(s=>{ conferir=s.docs.map(d=>({...d.data(),_id:d.id})); render(); }, ()=>render()); });
   db.collection("esgotados").onSnapshot(s=>{ esgotados=s.docs.map(d=>({...d.data(),_id:d.id})); render(); }, ()=>{});
   db.collection("tiktokshop").onSnapshot(s=>{ tts=s.docs.map(d=>({...d.data(),_id:d.id})); render(); }, ()=>{});
   assets = await (window.claude?.use ? window.claude.use("assets") : null);

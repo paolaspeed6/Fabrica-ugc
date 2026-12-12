@@ -37,3 +37,5 @@
 - 25/11: integração de mão única (Drive→PC) deixa o Tinder desatualizado; todo robô que decide produto devolve o resultado ao Tinder.
 - 09/12: contar vídeos com um detector só (cor do botão) deixou passar produto com 20 vídeos. Erro de leitura tem que pender para DESCARTAR, nunca para aprovar.
 - 10/12: corrigir só o robô não basta: as decisões antigas gravadas com a regra errada continuavam valendo na Produção e no Tinder. Ao mudar uma régua, invalidar as aprovações velhas em todo lugar que as lê.
+
+- 12/12: aba Conferir da Postagens ficou vazia (coleção conferir grande demais para ouvir inteira, erro silencioso). Corrigido: ouve só status pendente/editar/editando/resgatar. Coleção grande = ouvir com filtro.
