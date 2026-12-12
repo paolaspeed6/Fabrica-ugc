@@ -159,3 +159,6 @@ Problemas de qualidade sem perda (vídeo postado mesmo assim):
 ## Lista 10/12 A (10/12; pedido 20261210-163048)
 - 20 refações de imagem na fase 1 (US$ 0,79); falharam de novo: p03 A/B/C e p14 A/B/C (borda), p05 A, p07 A/B, p09 B/C. Sonnet reprovou depois de liberadas: p02 C, p05 B/C, p06 C, p10 A/B (sem refação). p05 sem cena aprovada: 6 imagens viraram cartão resgate. Gasto total US$ 3,70 (53 imagens + 16 clipes).
 | 2026-12-11 | Vários (p01, p03A, p06A, p10, p11) | Lista 11/12 A | 0,40 | 2,28 | Refação única de ~10 imagens (borda/Gemini); p10 gaiola reprovada 2x nas 3 cenas (montada com aviso), p03A e p06A e p01B/C falharam 2x |
+
+## Lista 08/12 A (12/12; pedido 20261208-130309, REPETIDO — K38)
+- O pedido já tinha sido entregue como Lista 11/12 A. Esta conversa produziu de novo: 9 produtos, 27 vídeos (0812A) na Conferir, US$ 3,27 a mais (saldo 42,65 -> 39,39). Trabalhos guardados fora do Git (lista0812A/trabalhos_0812A).

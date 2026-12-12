@@ -3,6 +3,11 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 08/12 A (12/12; pedido 20261208-130309 REPETIDO por engano, K38)
+- O mesmo pedido da Lista 11/12 A. Esta conversa ficou parada desde 08/12 esperando o OK e, com o "Ok" da dona em 12/12, produziu de novo sem ver que já estava pronto.
+- 27 vídeos na Conferir (9 produtos, 0812A-01..12), US$ 3,27 (saldo 39,39). Pulados: 3 por comissão, p02/p08 radiadores, p07 carretilha. Inclui p04 banco sapateira (pulado na 11/12 A).
+- Fiscal final: 23 OK, 4 AVISO (p03B cabos, p09B rosa, p10B gaiola, p12B tecido). A dona escolhe qual versão de cada produto fica.
+
 ## Lista 11/12 A (11/12; pedido 20261208-130309 do botão da Central do PC, teto US$ 9; trabalhos p665-p672)
 - 12 aprovados no conferir_ordem; a dona tirou os 2 radiadores (p02, p08) e a carretilha (p07). Fichador pulou p04 banco sapateira (1 foto só, manta cobrindo a ponta).
 - 24 vídeos na Conferir (8 produtos, 1112A-01..12). US$ 2,97 (saldo 45,60 -> 42,65).

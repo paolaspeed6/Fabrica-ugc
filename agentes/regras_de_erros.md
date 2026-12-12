@@ -403,3 +403,7 @@ Google Drive → `central_drive.py filtro <arquivo>` → ArtifactData set `confi
   (armário vizinho, bancada, parede), não só o produto; 9 eram refações que saíram do zero e reprovaram de novo na borda.
 - Agora: (1) folha.py só reprova por borda se a Gemini (grátis) confirmar que o PRODUTO está cortado/encostando (sem Gemini, reprova como antes);
   (2) refação por borda com foto 01 boa usa a guia do K24 (produto na posição da foto, só o cômodo muda), para qualquer produto.
+
+## K38 (12/12): o mesmo pedido da Central produzido 2 vezes (US$ 3,27 jogados fora)
+- O pedido 20261208-130309 foi entregue como Lista 11/12 A (outra conversa) e de novo como Lista 08/12 A (esta conversa, que ficou parada esperando OK desde 08/12). 27 vídeos repetidos na Conferir.
+- Agora: logo antes do 1º gasto (fase1), `git pull` + `central_drive.py ler` e conferir em producao_status.json se o pedido já está `pronto` ou em andamento noutra sessão. Se estiver, NÃO gastar: avisar a dona. Conversa que ficou parada mais de 1 dia: refazer essa checagem.
