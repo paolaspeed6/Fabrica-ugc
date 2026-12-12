@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 12/12 A (12/12; pedido 20261212-022200 do botão da Central do PC, teto US$ 9; trabalhos p673-p687)
+- 15 aprovados no conferir_ordem, nenhum pulado (perfume p05 entrou pela regra 15). 45 vídeos na Conferir (1212A-01..15). US$ 6,56 (saldo 39,39 -> 32,84).
+- Refs limpas à mão: p12 02c e p13 01c (propaganda recortada/branqueada), p14 só a 05 (01 tinha pessoa), p03 03 primeiro.
+- Fiscal Sonnet: 7 cenas reprovadas e refeitas 1x (p04 A/B/C: ficha dizia "boucle" pelo título, foto é tecido liso bege -> corrigida e aprovada; p09C, p15C aprovadas; p03B e p05B falharam 2x).
+- Fiscal final: 39 OK, 6 AVISO (p03 A/B/C kit com lâmina em disco inventada; p05 B/C tampa escura; p15C tom taupe), 0 descartar. Gemini tinha posto aviso falso em p09 (comparou com a rosa da foto 01) e p12: removidos.
+- Lição: título com material ("boucle") pode não bater com a foto 01; a foto manda (Fichador deve descrever a textura vista).
+
 ## Lista 08/12 A (12/12; pedido 20261208-130309 REPETIDO por engano, K38)
 - O mesmo pedido da Lista 11/12 A. Esta conversa ficou parada desde 08/12 esperando o OK e, com o "Ok" da dona em 12/12, produziu de novo sem ver que já estava pronto.
 - 27 vídeos na Conferir (9 produtos, 0812A-01..12), US$ 3,27 (saldo 39,39). Pulados: 3 por comissão, p02/p08 radiadores, p07 carretilha. Inclui p04 banco sapateira (pulado na 11/12 A).

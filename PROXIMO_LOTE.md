@@ -33,6 +33,7 @@ Atualizado: 2026-11-15 (Lista 15/11 A entregue). Histórico completo: memoria/hi
 - Jogo (Reino Encantado): https://claude.ai/artifact/XZAgnZ6G94M1vYAqo8hFAd
 
 ## Estado atual (12/12)
+- Lista 12/12 A (pedido 20261212-022200): 45 vídeos na Conferir (15 produtos, 1212A-01..15, p673-p687), US$ 6,56 de 9; nenhum pulado. Fiscal final 39 OK, 6 AVISO (p03 kit/lâmina, p05 tampa, p15C tom). Saldo WaveSpeed US$ 32,84. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 08/12 A: REPETIÇÃO do pedido 20261208-130309 (K38): 27 vídeos 0812A na Conferir, US$ 3,27; saldo WaveSpeed US$ 39,39. A dona decide quais ficam.
 - Lista 11/12 A (pedido 20261208-130309): 24 vídeos na Conferir (8 produtos, 1112A, p665-p672), US$ 2,97 de 9; pulados p02/p08 radiadores, p07 carretilha, p04 sapateira (1 foto). Fiscal final 18 OK, 6 AVISO. Saldo WaveSpeed US$ 42,65. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 10/12 A (pedido 20261210-163048): 30 vídeos na Conferir (10 produtos, 1012A, p655-p664) + resgate p05, US$ 3,70 de 9; pulados p01, p12, p13, p15. Fiscal final 24 OK, 6 AVISO. Saldo WaveSpeed US$ 45,60. Detalhe: memoria/historico_lotes.md (topo).
