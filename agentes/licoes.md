@@ -39,3 +39,4 @@
 - 10/12: corrigir só o robô não basta: as decisões antigas gravadas com a regra errada continuavam valendo na Produção e no Tinder. Ao mudar uma régua, invalidar as aprovações velhas em todo lugar que as lê.
 
 - 12/12: aba Conferir da Postagens ficou vazia (coleção conferir grande demais para ouvir inteira, erro silencioso). Corrigido: ouve só status pendente/editar/editando/resgatar. Coleção grande = ouvir com filtro.
+- 12/12: borda era 53% das reprovações (rembg mede vizinhos). Gemini confirma antes de reprovar; refação por borda usa a guia (K37).

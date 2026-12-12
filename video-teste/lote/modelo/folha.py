@@ -30,6 +30,24 @@ def medir(img):
                 baixo=round((H - 1 - ys.max()) / H * 100, 1), largura=round((xs.max() - xs.min()) / W * 100, 1))
 
 
+def borda_confirmada(p, q):
+    """12/12 (a dona: "muitas reprovações, quero menos desperdício"): a borda era 53% das reprovações dos lotes 10/12 e 11/12,
+    e o rembg mede tudo que se destaca (armário vizinho, bancada, parede), não só o produto. Antes de reprovar (e pagar a refação),
+    a Gemini (grátis) olha a cena e diz se o PRODUTO mesmo está cortado ou encostando na borda. Sem Gemini, reprova como antes."""
+    try:
+        sys.path.insert(0, str(B)); import fiscal_gemini as G
+        f = json.loads((B / f'{p}-ficha.json').read_text()); nome = f.get('nome_curto') or f.get('nome') or 'o produto'
+        r = G.chamar([{'text': f"Na imagem, o produto é: {nome}. Olhe só ESSE produto (ignore paredes, móveis, bancadas, plantas e outros objetos). "
+                       "Alguma parte dele está cortada pela borda da imagem ou encostando na borda esquerda ou direita? "
+                       'Responda JSON {"cortado": true|false, "motivo": "..."}'},
+                      {'inline_data': {'mime_type': 'image/jpeg', 'data': G.b64(q)}}], tent=2)
+        if isinstance(r, list): r = r[0]
+        print(p, q.stem, 'borda rembg -> Gemini:', r.get('cortado'), str(r.get('motivo', ''))[:100], flush=True)
+        return bool(r.get('cortado', True))
+    except Exception as e:
+        print(p, q.stem, 'Gemini indisponível, reprova pela medida:', e, flush=True); return True
+
+
 def fonte(n):
     for f in ('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf'):
         if os.path.exists(f): return ImageFont.truetype(f, n)
@@ -53,7 +71,7 @@ def produto(p):
         q = d / f'{c}.jpg'
         if not q.exists(): continue
         im = Image.open(q).convert('RGB'); m = medir(im); med[c] = m
-        if m and (min(m['esq'], m['dir']) < 3 or m['largura'] > 88) and (os.environ.get('FORCAR') or c not in fi):
+        if m and (min(m['esq'], m['dir']) < 3 or m['largura'] > 88) and (os.environ.get('FORCAR') or c not in fi) and borda_confirmada(p, q):
             fi[c] = dict(veredito='REPROVADO', provas=f"borda medida por código: folga esq {m['esq']}%, dir {m['dir']}%, largura {m['largura']}%",
                          corrigir_prompt=CORRIGIR_BORDA, risco_animacao='', fiscal='folha.py (rembg)')
         t = im.copy(); t.thumbnail((H * 9 // 16 + 1, H)); quadros.append((c, t, m))

@@ -137,14 +137,16 @@ def imagem(p, c):
     if s.get("estado") == "falhou": return f"{p} {c} falhou 2x: não refaz (regra: só 1 refação)"
     cobrar(f"img {p}{c}", 0.0396)
     fotos = [ref(f"{p}-fotos/{x}" if "/" not in x else x) for x in f["fotos_ref"]]
-    if eh_largo(f) and foto_boa(p, f) and not s.get("fix_img"):  # K24: produto largo fica onde a guia mostra; só o cômodo muda
+    refaz_borda = str(s.get("fix_img", "")).startswith("The whole product (all items together) fills at most 60 percent")
+    # 12/12: refação por borda saía do zero e reprovava de novo na borda (9 de 49 reprovações): agora usa a guia (posição da foto 01)
+    if foto_boa(p, f) and ((eh_largo(f) and not s.get("fix_img")) or refaz_borda):  # K24: produto largo fica onde a guia mostra; só o cômodo muda
         # (a dona, 01/11: foto do anúncio ruim = cria do zero; e a refação de uma cena com guia também sai do zero)
         g = guia(p, f); fotos = [ref(str(g.relative_to(B)))] + fotos
         txt = (FIEL.replace("image 1 below shows it", "the 2nd image shows it; image 1 is a layout guide with the same photo") + descr(f) + " Image 1 is a layout guide: the advertising photo placed inside a tall frame. The product stays exactly where it is in image 1, "
                "with the same size, angle, framing and proportions. Repaint everything around the product as a new room that fills the whole tall frame "
                "(new walls, floor continuing under the product, soft natural shadows); nothing of the old room, no plain borders. "
                "The other images show the exact product details and color. "
-               f"Setting: {s['texto']}" + FIM + (" " + s["fix_img"] if s.get("fix_img") else ""))
+               f"Setting: {s['texto']}" + FIM + (" " + s["fix_img"] if s.get("fix_img") and not refaz_borda else ""))
     else:
         txt = FIEL + descr(f) + f" Image 1 is the exact product and color. Setting: {s['texto']} {s['scale']} {s['camera']}" + FIM + (" " + s["fix_img"] if s.get("fix_img") else "")
     u = api("google/nano-banana-2.1/edit", {"prompt": txt, "images": fotos,
