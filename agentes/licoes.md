@@ -41,3 +41,4 @@
 - 12/12: aba Conferir da Postagens ficou vazia (coleção conferir grande demais para ouvir inteira, erro silencioso). Corrigido: ouve só status pendente/editar/editando/resgatar. Coleção grande = ouvir com filtro.
 - 12/12: borda era 53% das reprovações (rembg mede vizinhos). Gemini confirma antes de reprovar; refação por borda usa a guia (K37).
 - 12/12: pedido 20261208-130309 produzido 2x (Lista 11/12 A e Lista 08/12 A). Antes do 1º gasto, olhar producao_status do pedido (K38).
+- 12/12: lote duplicado (0812A = 1112A, US$ 3,27 a mais). Causa: a conversa principal abriu um lote novo para o mesmo pedido e deixou a conversa antiga esperando o OK; a dona deu OK lá. Regra: ao abrir conversa substituta, avisar a antiga e pedir para a dona arquivar.
