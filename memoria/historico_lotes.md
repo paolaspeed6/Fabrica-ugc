@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 12/12 B (12/12; pedido 20261212-155806 do botão da Central do PC, teto US$ 9; trabalhos p688-p696)
+- 14 aprovados no conferir_ordem (1 fora: Jogo de Luz LED). 27 vídeos na Conferir (9 produtos, 1212B-02..14). US$ 4,05 (34 imagens = 27 + 7 refações; 27 clipes).
+- Pulados antes de gastar: p01 auxiliar de partida (carro), p03 monitor ASUS ROG (logo de marca), p05 polia de bicicleta ergométrica (peça); pelo Fichador: p12 bebedouro pet (animal/arte em todas as fotos), p13 impressora NIIMBOT (colagem/propaganda).
+- Refs à mão: p07 chave recortada da colagem (01e.jpg, graxa/carregador apagados) + bolsa/baterias 01d; p04 só a foto 08 (as outras têm animais); p09 01c; p10 02/05.
+- Fiscal Sonnet: p04A (alça do encosto) e p07C (6 soquetes) refeitas 1x e aprovadas.
+- Fiscal final: 21 OK, 6 AVISO (p04 A/B tom/colchonete; p07 A/B soquetes curtos; p09 A/B corpo bege, 3 luzes), 0 descartar. Aviso Gemini falso em p07C (acessórios da colagem) removido; p11B ficou com aviso leve da base.
+
 ## Lista 12/12 A (12/12; pedido 20261212-022200 do botão da Central do PC, teto US$ 9; trabalhos p673-p687)
 - 15 aprovados no conferir_ordem, nenhum pulado (perfume p05 entrou pela regra 15). 45 vídeos na Conferir (1212A-01..15). US$ 6,56 (saldo 39,39 -> 32,84).
 - Refs limpas à mão: p12 02c e p13 01c (propaganda recortada/branqueada), p14 só a 05 (01 tinha pessoa), p03 03 primeiro.
