@@ -1,0 +1,97 @@
+{
+ "pedido": "20261215-205016",
+ "aprovados": [
+  {
+   "itemId": "58269756980",
+   "tinder": "gostei",
+   "nome": "Painel para TV até 75\" EDN Móveis Alpes",
+   "link": "https://shopee.com.br/product/1929663743/58269756980",
+   "videos": "2",
+   "vendas": "11",
+   "comissao_rs": "86,39",
+   "data": "2026-12-12 22:10",
+   "motivo": "2 vídeos, 11 vendas, v7=2 · 10 vendas no último mês",
+   "comissao_api": 69.1554,
+   "vendas_api": 11
+  },
+  {
+   "itemId": "58213985381",
+   "tinder": "gostei",
+   "nome": "Cadeira de Jantar Alto Padrão Em Aço Carbono Com Pintura Epóxi Estofado em Lautrec Verde Jad...",
+   "link": "https://shopee.com.br/product/1858023306/58213985381",
+   "videos": "0",
+   "vendas": "25",
+   "comissao_rs": "26,46",
+   "data": "2026-12-12 22:03",
+   "motivo": "0 vídeos, 25 vendas, v7=8 · prioridade (<= 1 vídeo) · 10 vendas no último mês",
+   "comissao_api": 15.8775,
+   "vendas_api": 18
+  },
+  {
+   "itemId": "58257513463",
+   "tinder": "gostei",
+   "nome": "Cadeira de Escritório Ergonômica Oslo Comfort Mesh com Apoio de Cabeça e Ajuste Lombar",
+   "link": "https://shopee.com.br/product/1619637531/58257513463",
+   "videos": "2",
+   "vendas": "37",
+   "comissao_rs": "35,18",
+   "data": "2026-12-12 21:59",
+   "motivo": "2 vídeos, 37 vendas, v7=12 · 11 vendas no último mês · estoque não lido",
+   "comissao_api": 28.7811,
+   "vendas_api": 18
+  },
+  {
+   "itemId": "54569722719",
+   "tinder": "gostei",
+   "nome": "COMISSÀOEXTRA Promoção Mesa De Cabeceira 45cm Pés Ferro Lateral De Cama Preto Dourado Off White Modern...",
+   "link": "https://shopee.com.br/product/935073869/54569722719",
+   "videos": "2",
+   "vendas": "16",
+   "comissao_rs": "38,99",
+   "data": "2026-12-12 21:42",
+   "motivo": "2 vídeos, 16 vendas, v7=12 · 14 vendas no último mês",
+   "comissao_api": 33.787,
+   "vendas_api": 17
+  },
+  {
+   "itemId": "58220517955",
+   "tinder": "gostei",
+   "nome": "Nobreak TS Shara, TS 1400VA, Universal, Biv Auto, 6T, Saida 11 ou 220V,1 BS 7AH, 1 Exp. 45AH - 4...",
+   "link": "https://shopee.com.br/product/1930141978/58220517955",
+   "videos": "0",
+   "vendas": "22",
+   "comissao_rs": "42,11",
+   "data": "2026-12-12 21:14",
+   "motivo": "0 vídeos, 22 vendas, v7=9 · prioridade (<= 1 vídeo) · 19 vendas no último mês · estoque não lido",
+   "comissao_api": 25.263,
+   "vendas_api": 23
+  },
+  {
+   "itemId": "58220553434",
+   "tinder": "gostei",
+   "nome": "Coifa de Parede Nardelli Vidro Curvo Clean 90cm Kromanox 127V",
+   "link": "https://shopee.com.br/product/1932650684/58220553434",
+   "videos": "2",
+   "vendas": "23",
+   "comissao_rs": "54,95",
+   "data": "2026-12-12 21:07",
+   "motivo": "2 vídeos, 23 vendas, v7=9 · 22 vendas no último mês · estoque não lido",
+   "comissao_api": 32.97,
+   "vendas_api": 23
+  },
+  {
+   "itemId": "58221167783",
+   "tinder": "gostei",
+   "nome": "Kit 2 Poltronas Cadeiras de Jantar Lua Decoração Pés Palito Moderna Veludo",
+   "link": "https://shopee.com.br/product/1627989491/58221167783",
+   "videos": "3",
+   "vendas": "24",
+   "comissao_rs": "47,99",
+   "data": "2026-12-12 21:02",
+   "motivo": "3 vídeos, 24 vendas, v7=10 · 24 vendas no último mês",
+   "comissao_api": 41.587,
+   "vendas_api": 27
+  }
+ ],
+ "fora": []
+}
