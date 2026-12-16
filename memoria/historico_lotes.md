@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 15/12 A (16/12; pedido 20261215-205016 do botão da Central do PC, teto US$ 4,20; trabalhos p697-p702)
+- 7 aprovados no conferir_ordem; pulado antes de gastar p05 nobreak TS Shara (logo "tsshara" grande, como o monitor ASUS). 18 vídeos na Conferir (6 produtos, 1512A-01..07). US$ 2,53 (saldo WaveSpeed 28,80 -> 26,29).
+- Refs limpas pelo Fichador: p01 01c (enfeites da prateleira apagados), p03 01c (cadeira recortada com rembg, sem o "0%" de propaganda; anúncio com 1 foto só, medidas estimadas).
+- Fiscal Sonnet: p02B (assento/verde) e p03A (tecido taupe) refeitas 1x; p03A aprovada, p02B falhou. Falharam 2x: p02B, p03B, p06B.
+- Fiscal final: 14 OK, 4 AVISO (p02 B/C verde oliva e pés dourados; p03 B/C apoio lombar escuro maior), 0 descartar. Avisos nos cartões.
+- Lição: refação pedida pela Sonnet depois da fase1 não roda sozinha (aplicar_fiscal pula cena já "animar"); feita à mão (estado None + fix_img).
+
 ## Lista 12/12 B (12/12; pedido 20261212-155806 do botão da Central do PC, teto US$ 9; trabalhos p688-p696)
 - 14 aprovados no conferir_ordem (1 fora: Jogo de Luz LED). 27 vídeos na Conferir (9 produtos, 1212B-02..14). US$ 4,05 (34 imagens = 27 + 7 refações; 27 clipes).
 - Pulados antes de gastar: p01 auxiliar de partida (carro), p03 monitor ASUS ROG (logo de marca), p05 polia de bicicleta ergométrica (peça); pelo Fichador: p12 bebedouro pet (animal/arte em todas as fotos), p13 impressora NIIMBOT (colagem/propaganda).

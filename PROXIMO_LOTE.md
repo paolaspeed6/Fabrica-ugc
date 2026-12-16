@@ -32,7 +32,8 @@ Atualizado: 2026-11-15 (Lista 15/11 A entregue). Histórico completo: memoria/hi
 - Tinder: https://claude.ai/artifact/U1eK13L3ufz213GvJcXkni
 - Jogo (Reino Encantado): https://claude.ai/artifact/XZAgnZ6G94M1vYAqo8hFAd
 
-## Estado atual (12/12)
+## Estado atual (16/12)
+- Lista 15/12 A (pedido 20261215-205016): 18 vídeos na Conferir (6 produtos, 1512A, p697-p702), US$ 2,53 de 4,20; pulado p05 nobreak (logo). Fiscal final 14 OK, 4 AVISO. Saldo WaveSpeed US$ 26,29. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 12/12 B (pedido 20261212-155806): 27 vídeos na Conferir (9 produtos, 1212B, p688-p696), US$ 4,05 de 9; pulados p01 carro, p03 monitor logo, p05 peça bike, p12 bebedouro (animal), p13 impressora (colagem). Fiscal final 21 OK, 6 AVISO. Saldo WaveSpeed US$ 28,80. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 12/12 A (pedido 20261212-022200): 45 vídeos na Conferir (15 produtos, 1212A-01..15, p673-p687), US$ 6,56 de 9; nenhum pulado. Fiscal final 39 OK, 6 AVISO (p03 kit/lâmina, p05 tampa, p15C tom). Saldo WaveSpeed US$ 32,84. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 08/12 A: REPETIÇÃO do pedido 20261208-130309 (K38): 27 vídeos 0812A na Conferir, US$ 3,27; saldo WaveSpeed US$ 39,39. A dona decide quais ficam.

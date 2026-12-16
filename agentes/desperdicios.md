@@ -166,4 +166,6 @@ Problemas de qualidade sem perda (vídeo postado mesmo assim):
 | 2026-12-12 | Poltrona orgânica (p04 A/B/C) | Lista 12/12 A | 0,12 | 0,68 | Ficha dizia "boucle" (título), foto 01 é tecido liso bege quente: 3 cenas cinza/grossas reprovadas pela Sonnet e refeitas (aprovadas) |
 | 2026-12-12 | Vários (p03B p05B p09C p15C) | Lista 12/12 A | 0,16 | 0,91 | Sonnet: alça inventada (p03B), vaso-garrafa (p05B), ícones do painel (p09C), tom do estofado (p15C); refeitas 1x; p03B e p05B reprovaram de novo (falhou) |
 | 2026-12-12 | Vários (p02A p06A p06C p08C p09C) | Lista 12/12 B | 0,20 | 1,14 | 5 imagens refeitas na fase1 (borda/Gemini) |
+| 2026-12-16 | Vários (p01B p03B p03C p06A p06B p07A) | Lista 15/12 A | 0,24 | 1,37 | 6 imagens refeitas na fase1 (borda/Gemini); p03B e p06B falharam 2x |
+| 2026-12-16 | Cadeiras (p02B p03A) | Lista 15/12 A | 0,08 | 0,45 | Sonnet: p02B assento grosso/verde menta, p03A tecido taupe em vez de cinza-lilás; refeitas 1x; p02B falhou de novo |
 | 2026-12-12 | Cama pet (p04A) e chave de impacto (p07C) | Lista 12/12 B | 0,08 | 0,45 | Sonnet: alça do encosto faltando (p04A), 6 soquetes em vez de 5 (p07C); refeitas 1x e aprovadas |

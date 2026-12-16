@@ -10444,5 +10444,113 @@
 "conta": "shopee",
 "trilha": "comercial_01_piano_cordas.flac",
 "quando": "2026-12-12 19:31"
+},
+{
+"video": "p697_a_umdia",
+"conta": "shopee",
+"trilha": "animada_05_piano_vibrafone.wav",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p697_b_faixas",
+"conta": "shopee",
+"trilha": "cinematico_04_cordas_coro.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p697_c_direto",
+"conta": "shopee",
+"trilha": "pop_alegre_02_guitarra_sinos.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p698_a_umdia",
+"conta": "shopee",
+"trilha": "bossa_nova_01_violao_flauta.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p698_b_faixas",
+"conta": "shopee",
+"trilha": "piano_bonito_01_piano_cordas.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p698_c_direto",
+"conta": "shopee",
+"trilha": "eletronico_chill_01_pad_rhodes.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p699_a_umdia",
+"conta": "shopee",
+"trilha": "ukulele_feliz_04_violao_flautim.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p699_b_faixas",
+"conta": "shopee",
+"trilha": "funk_groove_04_clavinete_sintetizador.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p699_c_direto",
+"conta": "shopee",
+"trilha": "tropical_04_marimba_pan.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p700_a_umdia",
+"conta": "shopee",
+"trilha": "comercial_02_piano_pizzicato.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p700_b_faixas",
+"conta": "shopee",
+"trilha": "animada_03_piano_sinos.wav",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p700_c_direto",
+"conta": "shopee",
+"trilha": "cinematico_01_cordas_trompas.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p701_a_umdia",
+"conta": "shopee",
+"trilha": "pop_alegre_03_piano_assobio.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p701_b_faixas",
+"conta": "shopee",
+"trilha": "bossa_nova_02_violao_vibrafone.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p701_c_direto",
+"conta": "shopee",
+"trilha": "piano_bonito_04_piano_coro.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p702_a_umdia",
+"conta": "shopee",
+"trilha": "eletronico_chill_03_pad_pluck.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p702_b_faixas",
+"conta": "shopee",
+"trilha": "ukulele_feliz_02_violao_glock.flac",
+"quando": "2026-12-16 00:22"
+},
+{
+"video": "p702_c_direto",
+"conta": "shopee",
+"trilha": "funk_groove_03_rhodes_sax.flac",
+"quando": "2026-12-16 00:22"
 }
 ]
