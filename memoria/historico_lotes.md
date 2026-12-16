@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 16/12 A (16/12; pedido 20261216-162852 do botão da Central do PC, teto US$ 7,80; trabalhos p703-p712)
+- 11 aprovados no conferir_ordem (2 fora por comissão: cadeiras de junco, cafeteira Sokany). Pulado antes de gastar p06 cadeira para auto (regra: cadeira de carro). Perfumes Armaf p02/p05 produzidos (regra 15 produto pequeno; o frasco é o produto, como Maleka 02/11 B). 30 vídeos na Conferir (1612A-01..11). US$ 4,44 (saldo 26,29 -> 21,85).
+- Refs limpas pelo Fichador: p04 01_limpa/cooktop_topo (foto 01 banner amarelo), p09 02c, p10 01c (ícones apagados; pus 01c primeiro porque na 02 o voil esvoaça), p01 03_recorte.
+- Fase1: 7 refações (borda/Gemini); falharam 2x p05B, p10B, p10C. Fiscal Sonnet reprovou 7 aprovadas pelo Gemini (tampa/medalhão cobre nos perfumes, arcos faltando em p03, tom da cadeira p08); refeitas 1x à mão (estado None + fase1 de novo nos 4 produtos) e todas aprovadas.
+- Fiscal final: 24 OK, 6 AVISO (p03 A/C cilindros acinzentados; p08 A/C cadeira mais escura; p10 B/C cortina bege em vez de branca), 0 descartar. Avisos nos cartões.
+- Fichador 2 (Sonnet) respondeu o relatório sem gravar os arquivos; só gravou quando cobrado. Conferir com ls depois de cada Fichador.
+
 ## Lista 15/12 A (16/12; pedido 20261215-205016 do botão da Central do PC, teto US$ 4,20; trabalhos p697-p702)
 - 7 aprovados no conferir_ordem; pulado antes de gastar p05 nobreak TS Shara (logo "tsshara" grande, como o monitor ASUS). 18 vídeos na Conferir (6 produtos, 1512A-01..07). US$ 2,53 (saldo WaveSpeed 28,80 -> 26,29).
 - Refs limpas pelo Fichador: p01 01c (enfeites da prateleira apagados), p03 01c (cadeira recortada com rembg, sem o "0%" de propaganda; anúncio com 1 foto só, medidas estimadas).
