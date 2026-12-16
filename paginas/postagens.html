@@ -342,7 +342,7 @@ function render(){
     tela.append(l); scrollTo(0,y); return;
   }
   if(aba==="esg"){
-    const lista=[...esgotados].sort((a,b)=>(a.conferir_em||"").localeCompare(b.conferir_em||""));
+    const lista=[...esgotados].sort((a,b)=>(b.clicado_em||b.marcado_em||"").localeCompare(a.clicado_em||a.marcado_em||"")); // a dona 16/12: o último clicado primeiro
     const vence=lista.filter(e=>(e.conferir_em||"")<=hoje()).length;
     const cab=el("div","sep"); const tx=el("div"); tx.append(el("span",null,"Conferência mensal"),el("b",null,`${lista.length} esgotados · ${vence} para conferir hoje`)); cab.append(tx); l.append(cab);
     lista.filter(acha).forEach(e=>{ const d=el("div","item"); const im=el("img"); if(e.poster) im.src=e.poster; im.alt=""; im.loading="lazy";
@@ -350,7 +350,7 @@ function render(){
       t.append(el("span",null,`Lote ${dataBR(e.lote)} · esgotou ${dataBR(e.marcado_em)} · ${venc?"conferir agora":"conferir em "+dataBR(e.conferir_em)}`));
       const bs=el("div","redes"); const a=el("a",null,"Ver na Shopee ↗"); a.href=e.link_produto||"#"; a.target="_blank"; a.rel="noopener";
       const sim=el("button","leve","Voltou ao estoque"); sim.onclick=async()=>{ sim.disabled=true; try{ await voltouEstoque(e); }catch(x){ sim.disabled=false; sim.textContent="Não salvou, toque de novo"; } };
-      const nao=el("button","leve","Ainda esgotado"); nao.onclick=()=>db.doc("esgotados/"+e._id).update({conferir_em:mais30()});
+      const nao=el("button","leve","Ainda esgotado"); nao.onclick=()=>db.doc("esgotados/"+e._id).update({conferir_em:mais30(),clicado_em:new Date().toISOString()});
       bs.append(a,sim,nao); t.append(bs); d.append(im,t,el("span","estado"+(venc?"":" ok"),venc?"Conferir":"Aguardar")); l.append(d); });
     if(!lista.length) l.append(el("div","vazio","Nenhum produto esgotado."));
     tela.append(l); scrollTo(0,y); return;

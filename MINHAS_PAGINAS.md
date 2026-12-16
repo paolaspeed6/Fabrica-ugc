@@ -37,3 +37,4 @@
 - 27/11: Postagens: rodízio de modelo REMOVIDO (a dona testou e não mudou nada). "Para postar" volta a mostrar A, B e C juntos, produtos mais antigos primeiro (ordem do lote, depois a hora do Ok). Versão publicada partiu da que estava no ar (aba TikTok Shop de 25/11 incluída).
 - 02/12: limpeza do armazenamento da Postagens: apagados 13 vídeos soltos (nenhum pedido da aba TikTok Shop usava), ~111 MB. Nada usado foi apagado.
 - 02/12 (2): Postagens "desorganizada": em "Para postar" o mesmo produto aparecia picado (A, outro produto, B...) porque a ordem usava a hora do Ok antes da ordem do lote. Agora cada produto fica inteiro (A, B, C juntos), na ordem do lote. A versão publicada partiu da que estava no ar (botão 🧹 Liberar espaço de 01/12 incluído).
+- 16/12: Postagens, aba Esgotados: o último clicado (Esgotado ou "Ainda esgotado") fica em primeiro (campo clicado_em; sem ele, marcado_em).
