@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 17/12 B (17/12; pedido 20261217-015611 do botão da Central do PC, teto US$ 9; trabalhos p724-p734)
+- 14 aprovados no conferir_ordem (1 fora: cadeira Edera, comissão). Pulados antes de gastar: p03 cama Vingadores (personagens Marvel), p08 climatizador 12/24 V de caminhão (peça de veículo, só arte), p10 monitor ASUS TUF (logo). 33 vídeos na Conferir (1712B-01..14). US$ 4,54 (saldo 17,40 -> 12,86).
+- Refs recortadas pelo Fichador (PIL, sem rembg): p01 01c/01d, p04 02c, p05 01c (lixeira do meio da foto de 3), p06 04c, p07 01c (sem taças), p13 01c.
+- Fase1: 33 aprovadas por código+Gemini; Sonnet reprovou 6 (p01B, p02B, p04B, p07B, p13B, p13C), refeitas 1x: p01B, p07B, p13B falharam 2x.
+- Fiscal final: 20 OK, 13 AVISO (p01 A/B/C grade lisa e ventiladores menores; p02 A/B/C bolso de tela/alça; p07 B/C madeira mais escura; p09 A/B/C base maior e prata fria; p13 B/C pás escuras e suporte), 0 descartar. Avisos falsos do Gemini em p05 (comparou com a foto de 3 lixeiras) e p14 removidos. p12C entregue com aviso do auditor (cena quase parada).
+- A aba Conferir do PC recebeu os cartões antes dos avisos da Fiscal final (central_drive conferir não reescreve).
+
 ## Lista 17/12 A (17/12; pedido 20261216-222240 do botão da Central do PC, teto US$ 7,80; trabalhos p713-p723)
 - 12 aprovados no conferir_ordem (1 fora: Kit 2 Cadeiras Lua, comissão). Pulado pelo Fichador p01 monitor portátil (foto 01 colagem com selos; 02-04 com texto/mão/pessoa). 33 vídeos na Conferir (1712A-02..12). US$ 4,44 (saldo 21,85 -> 17,40).
 - Refs limpas à mão: p04 01c (rack recortado em fundo branco, perfumes BLEU DE CHANEL do tampo apagados), p11 05c (cortina branca sem o logo "Confiança"), p12 05c (carrinho recortado com rembg, sem a marca d'água SNZESKE; a foto 01 tinha mulher e bebê).
