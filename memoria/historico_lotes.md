@@ -3,6 +3,12 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 17/12 C (17/12; pedido 20261217-153854 do botão da Central do PC, teto US$ 9; trabalhos p735-p746)
+- 14 aprovados no conferir_ordem (1 fora: perfume Rayhaan Obsidian, comissão). Pulados antes de gastar: p13 nobreak Ragtech (logo), p14 amortecedor/coxim Xsara Picasso (peça de veículo). 36 vídeos na Conferir (1712C-01..12). US$ 5,30 (saldo 12,86 -> 7,61).
+- Refs recortadas pelo Fichador: p01 01c/02c (base sem colchão; 02c primeiro porque a 01c tinha frascos na prateleira), p02 01c, p03 01c/02c, p04 02c, p05 01c (render da foto 08 sem TV), p07 01c (todas as fotos com propaganda), p08 03c, p10 01c (logo Decoratta), p12 01c. p09 Maleka só frasco rosa (fotos 03/04 roxo).
+- Fase1: 5 refeitas por borda/Gemini (todas aprovadas). Sonnet reprovou p09B (letra inventada), p11A/C (cadeiras escondidas/marrons), p12 A/B/C (tapete cortado); eu reprovei p09C (copinho na bandeja). Refeitas 1x: p12A e p12B falharam 2x; p12 saiu só com a cena C.
+- Fiscal final: 26 OK, 10 AVISO (p01 A/B metades da base; p04 A/B tela bege no rolo deitado; p08 A/B/C cortina mais escura; p12 A/B/C borda verde-oliva), 0 descartar. Aviso falso do Gemini em p05C (comparou com a foto 01 de outra variante) removido. p01B entregue com aviso do auditor (cena quase parada).
+
 ## Lista 17/12 B (17/12; pedido 20261217-015611 do botão da Central do PC, teto US$ 9; trabalhos p724-p734)
 - 14 aprovados no conferir_ordem (1 fora: cadeira Edera, comissão). Pulados antes de gastar: p03 cama Vingadores (personagens Marvel), p08 climatizador 12/24 V de caminhão (peça de veículo, só arte), p10 monitor ASUS TUF (logo). 33 vídeos na Conferir (1712B-01..14). US$ 4,54 (saldo 17,40 -> 12,86).
 - Refs recortadas pelo Fichador (PIL, sem rembg): p01 01c/01d, p04 02c, p05 01c (lixeira do meio da foto de 3), p06 04c, p07 01c (sem taças), p13 01c.

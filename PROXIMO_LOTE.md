@@ -33,6 +33,7 @@ Atualizado: 2026-11-15 (Lista 15/11 A entregue). Histórico completo: memoria/hi
 - Jogo (Reino Encantado): https://claude.ai/artifact/XZAgnZ6G94M1vYAqo8hFAd
 
 ## Estado atual (17/12)
+- Lista 17/12 C (pedido 20261217-153854): 36 vídeos na Conferir (12 produtos, 1712C, p735-p746), US$ 5,30 de 9; pulados p13 nobreak Ragtech (logo), p14 amortecedor Xsara (peça de veículo). Fiscal final 26 OK, 10 AVISO. Saldo WaveSpeed US$ 7,61 (não dá lote de 15: recarregar). Detalhe: memoria/historico_lotes.md (topo).
 - Lista 17/12 B (pedido 20261217-015611): 33 vídeos na Conferir (11 produtos, 1712B, p724-p734), US$ 4,54 de 9; pulados p03 cama Vingadores, p08 climatizador de caminhão, p10 monitor ASUS. Fiscal final 20 OK, 13 AVISO. Saldo WaveSpeed US$ 12,86. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 17/12 A (pedido 20261216-222240): 33 vídeos na Conferir (11 produtos, 1712A, p713-p723), US$ 4,44 de 7,80; pulado p01 monitor portátil (só arte de propaganda). Fiscal final 24 OK, 9 AVISO. Saldo WaveSpeed US$ 17,40. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 16/12 A (pedido 20261216-162852): 30 vídeos na Conferir (10 produtos, 1612A, p703-p712), US$ 4,44 de 7,80; pulado p06 cadeira de carro. Perfumes Armaf entraram (regra 15). Fiscal final 24 OK, 6 AVISO. Saldo WaveSpeed US$ 21,85. Detalhe: memoria/historico_lotes.md (topo).
