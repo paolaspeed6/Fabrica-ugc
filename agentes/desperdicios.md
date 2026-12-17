@@ -171,3 +171,4 @@ Problemas de qualidade sem perda (vídeo postado mesmo assim):
 | 2026-12-12 | Cama pet (p04A) e chave de impacto (p07C) | Lista 12/12 B | 0,08 | 0,45 | Sonnet: alça do encosto faltando (p04A), 6 soquetes em vez de 5 (p07C); refeitas 1x e aprovadas |
 | 2026-12-16 | Vários (p03A p05B p07A p07B p10A p10B p10C) | Lista 16/12 A | 0,28 | 1,60 | 7 imagens refeitas na fase1 (borda/Gemini); p05B, p10B e p10C falharam 2x |
 | 2026-12-16 | Perfumes, kit cilindros, cadeira (p02C p03B p03C p05A p05C p08A p08C) | Lista 16/12 A | 0,28 | 1,60 | Sonnet: tampa/medalhão cobre em vez de prata (p02C p05A p05C), arco faltando (p03B p03C), cadeira caramelo/cáqui em vez de bege (p08A p08C); refeitas 1x e aprovadas |
+| 2026-12-17 | Tapete sisal (p02 A/B), cortina (p11 A/B) | Lista 17/12 A | 0,16 | 0,91 | 4 imagens refeitas que falharam de novo (tapete diferente; cortina creme translúcida sem o forro) |

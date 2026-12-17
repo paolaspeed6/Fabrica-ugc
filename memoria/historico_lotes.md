@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 17/12 A (17/12; pedido 20261216-222240 do botão da Central do PC, teto US$ 7,80; trabalhos p713-p723)
+- 12 aprovados no conferir_ordem (1 fora: Kit 2 Cadeiras Lua, comissão). Pulado pelo Fichador p01 monitor portátil (foto 01 colagem com selos; 02-04 com texto/mão/pessoa). 33 vídeos na Conferir (1712A-02..12). US$ 4,44 (saldo 21,85 -> 17,40).
+- Refs limpas à mão: p04 01c (rack recortado em fundo branco, perfumes BLEU DE CHANEL do tampo apagados), p11 05c (cortina branca sem o logo "Confiança"), p12 05c (carrinho recortado com rembg, sem a marca d'água SNZESKE; a foto 01 tinha mulher e bebê).
+- Fase1: p02 A/B falharam 2x (tapete), p11A falhou. Fiscal Sonnet reprovou p03C (colchão losango), p10B (reflexo cobrindo o vidro), p11B (cortina creme translúcida); refeitas 1x à mão: p03C e p10B aprovadas, p11B falhou.
+- Fiscal final: 24 OK, 9 AVISO (p04 A/B/C rack espelhado/porta maior do outro lado; p08 A/B/C poltrona mais bege que o cinza; p12 A/B/C capota marrom escura e assento sem estampa), 0 descartar. Aviso falso do Gemini em p02 (comparou o sofá da foto 01, não o tapete) removido.
+- Textos do Fichador vieram embrulhados em {"pNN": {...}}: desembrulhados antes do textos.py.
+
 ## Lista 16/12 A (16/12; pedido 20261216-162852 do botão da Central do PC, teto US$ 7,80; trabalhos p703-p712)
 - 11 aprovados no conferir_ordem (2 fora por comissão: cadeiras de junco, cafeteira Sokany). Pulado antes de gastar p06 cadeira para auto (regra: cadeira de carro). Perfumes Armaf p02/p05 produzidos (regra 15 produto pequeno; o frasco é o produto, como Maleka 02/11 B). 30 vídeos na Conferir (1612A-01..11). US$ 4,44 (saldo 26,29 -> 21,85).
 - Refs limpas pelo Fichador: p04 01_limpa/cooktop_topo (foto 01 banner amarelo), p09 02c, p10 01c (ícones apagados; pus 01c primeiro porque na 02 o voil esvoaça), p01 03_recorte.

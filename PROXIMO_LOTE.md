@@ -32,7 +32,8 @@ Atualizado: 2026-11-15 (Lista 15/11 A entregue). Histórico completo: memoria/hi
 - Tinder: https://claude.ai/artifact/U1eK13L3ufz213GvJcXkni
 - Jogo (Reino Encantado): https://claude.ai/artifact/XZAgnZ6G94M1vYAqo8hFAd
 
-## Estado atual (16/12)
+## Estado atual (17/12)
+- Lista 17/12 A (pedido 20261216-222240): 33 vídeos na Conferir (11 produtos, 1712A, p713-p723), US$ 4,44 de 7,80; pulado p01 monitor portátil (só arte de propaganda). Fiscal final 24 OK, 9 AVISO. Saldo WaveSpeed US$ 17,40. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 16/12 A (pedido 20261216-162852): 30 vídeos na Conferir (10 produtos, 1612A, p703-p712), US$ 4,44 de 7,80; pulado p06 cadeira de carro. Perfumes Armaf entraram (regra 15). Fiscal final 24 OK, 6 AVISO. Saldo WaveSpeed US$ 21,85. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 15/12 A (pedido 20261215-205016): 18 vídeos na Conferir (6 produtos, 1512A, p697-p702), US$ 2,53 de 4,20; pulado p05 nobreak (logo). Fiscal final 14 OK, 4 AVISO. Saldo WaveSpeed US$ 26,29. Detalhe: memoria/historico_lotes.md (topo).
 - Lista 12/12 B (pedido 20261212-155806): 27 vídeos na Conferir (9 produtos, 1212B, p688-p696), US$ 4,05 de 9; pulados p01 carro, p03 monitor logo, p05 peça bike, p12 bebedouro (animal), p13 impressora (colagem). Fiscal final 21 OK, 6 AVISO. Saldo WaveSpeed US$ 28,80. Detalhe: memoria/historico_lotes.md (topo).
