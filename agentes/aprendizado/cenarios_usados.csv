@@ -2182,3 +2182,39 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-12-17,L1712B p07 banqueta-alta-charmy-madeira-courissimo,A,balcao de cozinha americana manha,porcelanato travertino bege 60x120,verde-pistache liso com marcenaria branca,pistache/bege/branco/quartzo
 2026-12-17,L1712B p07 banqueta-alta-charmy-madeira-courissimo,B,varanda gourmet apartamento golden hour,porcelanato cimento escuro 90x90,estuque cinza-quente com porta de vidro preta,cinza/grafite/granito/verde
 2026-12-17,L1712B p07 banqueta-alta-charmy-madeira-courissimo,C,ilha de cozinha casa noite spots,espinha carvalho medio,bordo fosco com prateleira de latao,bordo/carvalho/latao/cinza
+2026-12-17,L1712C p01 cama-box-solteiro-courino-88x188,A,quarto solteiro apartamento manha,carvalho claro com tapete de juta,verde-salvia fosco liso,salvia/carvalho/juta/branco
+2026-12-17,L1712C p01 cama-box-solteiro-courino-88x188,B,quarto de hospedes casa terrea tarde,porcelanato rustico areia,terracota suave com janela preta,terracota/areia/nogueira/branco
+2026-12-17,L1712C p01 cama-box-solteiro-courino-88x188,C,quarto jovem noite abajur,vinilico nogueira com tapete la cinza,azul-petroleo fosco,petroleo/nogueira/cinza/preto
+2026-12-17,L1712C p02 banco-sapateira-porta-branco-100,A,hall de entrada apartamento manha,porcelanato pedra bege 80x80,amarelo-manteiga com espelho redondo,manteiga/bege/juta/verde
+2026-12-17,L1712C p02 banco-sapateira-porta-branco-100,B,corredor apartamento fim de tarde LED,nogueira escura tabua larga,painel ripado nogueira,nogueira/preto/terracota/creme
+2026-12-17,L1712C p02 banco-sapateira-porta-branco-100,C,varanda de entrada casa golden hour,ceramica terracota rustica 30x60,tijolo branco com porta de vidro preta,terracota/branco/oliva/cinza
+2026-12-17,L1712C p03 cadeira-ergonomica-giratoria-preta,A,home office casa manha,laminado carvalho claro com tapete la cinza,verde-musgo fosco,musgo/carvalho/cinza/figueira
+2026-12-17,L1712C p03 cadeira-ergonomica-giratoria-preta,B,sala de estudos apartamento tarde,vinilico carvalho quente,azul-acinzentado claro com estante nogueira,azulacinza/nogueira/branco/mel
+2026-12-17,L1712C p03 cadeira-ergonomica-giratoria-preta,C,loft entardecer janela industrial,nogueira escura polida,branco liso com janela preta,branco/nogueira/preto/latao
+2026-12-17,L1712C p04 tela-viveiro-galvanizada-1x50,A,area de servico coberta manha,porcelanato concreto cinza,areia quente lisa,areia/cinza/branco/aco
+2026-12-17,L1712C p04 tela-viveiro-galvanizada-1x50,B,garagem oficina moderna tarde,epoxi grafite,branco liso com pegboard,grafite/branco/carvalho/aco
+2026-12-17,L1712C p04 tela-viveiro-galvanizada-1x50,C,quintal casa moderna golden hour,gramado baixo com pavers cinza,cerca ripada madeira clara,verde/cinza/madeira/limao
+2026-12-17,L1712C p05 rack-suspenso-compacto-112-3-portas,A,sala de estar apartamento manha,espinha carvalho claro com tapete creme,gesso off-white com quadro areia,offwhite/carvalho/areia/oliva
+2026-12-17,L1712C p05 rack-suspenso-compacto-112-3-portas,B,sala compacta golden hour,vinilico nogueira com tapete juta redondo,mostarda-ocre liso,ocre/nogueira/boucle/preto
+2026-12-17,L1712C p05 rack-suspenso-compacto-112-3-portas,C,sala de familia noite,porcelanato cinza-claro largo,rosa-cha fosco,rosacha/cinza/linho/monstera
+2026-12-17,L1712C p06 mesa-lateral-redonda-preta,A,canto de leitura manha,carvalho claro com tapete aveia,creme-linho com quadro,creme/aveia/carvalho/boucle
+2026-12-17,L1712C p06 mesa-lateral-redonda-preta,B,suite quarto casal noite arandela,parquet nogueira com tapete cinza,verde-eucalipto fosco,eucalipto/nogueira/linho/cinza
+2026-12-17,L1712C p06 mesa-lateral-redonda-preta,C,hall de casa golden hour,porcelanato pedra cinza-claro,branco liso com janela em arco,branco/cinza/carvalho/terracota
+2026-12-17,L1712C p07 climatizador-bak-3-em-1,A,sala de estar tarde,porcelanato cimento claro 90x90,verde-salvia fosco,salvia/cimento/linho/figueira
+2026-12-17,L1712C p07 climatizador-bak-3-em-1,B,home office manha,vinilico carvalho amendoa,azul-petroleo fosco,petroleo/amendoa/carvalho/preto
+2026-12-17,L1712C p07 climatizador-bak-3-em-1,C,quarto de casal noite abajur,freijo tabua larga,terracota-rosado fosco,terracota/freijo/aveia/verde
+2026-12-17,L1712C p08 cortina-blackout-6m-chumbo,A,sala de estar grande manha,carvalho escovado com tapete de juta,off-white liso com painel ripado de freijo,offwhite/freijo/carvalho/verde
+2026-12-17,L1712C p08 cortina-blackout-6m-chumbo,B,suite de casal noite abajur,carpete de la palha,areia fosco liso,areia/palha/linho/carvalho
+2026-12-17,L1712C p08 cortina-blackout-6m-chumbo,C,sala de familia tarde,cimento queimado claro com tapete de la creme,azul-acinzentado claro liso,azul-cinza/cimento/creme/carvalho
+2026-12-17,L1712C p09 perfume-armaf-club-de-nuit-maleka-105,A,aparador de hall manha,carvalho claro espinha de peixe,verde-oliva fosco,oliva/freijo/linho/dourado
+2026-12-17,L1712C p09 perfume-armaf-club-de-nuit-maleka-105,B,nicho de estante sala noite spot,madeira nogueira escura,nogueira com luz quente,nogueira/bege/ambar/dourado
+2026-12-17,L1712C p09 perfume-armaf-club-de-nuit-maleka-105,C,mesa lateral de sofa tarde,cimento claro,terracota fosco,terracota/carvalho/creme/verde
+2026-12-17,L1712C p10 kit-3-banquetas-baixas-creme,A,varanda coberta de apartamento manha,deck de teca,estuque branco-quente liso,branco-quente/teca/carvalho/verde
+2026-12-17,L1712C p10 kit-3-banquetas-baixas-creme,B,copa de cozinha moderna tarde,porcelanato off-white 30x30,azulejo verde-profundo brilhante,verde/offwhite/carvalho/latao
+2026-12-17,L1712C p10 kit-3-banquetas-baixas-creme,C,area gourmet coberta fim de tarde,porcelanato rustico cinza-claro,tijolo branco pintado,branco/cinza/madeira/preto
+2026-12-17,L1712C p11 conjunto-6-cadeiras-plasticas-pretas-mor,A,area gourmet coberta tarde mesa longa,porcelanato cinza-claro grande formato,bloco de concreto pintado de branco,branco/cinza/madeira-escura/verde
+2026-12-17,L1712C p11 conjunto-6-cadeiras-plasticas-pretas-mor,B,quintal moderno pergola manha,deck de ipe,muro grafite com jardim vertical,grafite/ipe/verde/preto
+2026-12-17,L1712C p11 conjunto-6-cadeiras-plasticas-pretas-mor,C,varanda de casa de praia golden hour,cimento queimado areia,turquesa fosco com porta branca,turquesa/areia/branco/verde
+2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,A,sala de estar manha,porcelanato amadeirado cinza-claro,azul-acinzentado fosco,azul-cinza/linho/carvalho/verde
+2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,B,suite de casal tarde,carvalho medio ripado,branco-quente liso,branco/carvalho/palha/verde
+2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,C,sala de estar noite abajur,porcelanato cimento claro 90x90,verde-musgo fosco,musgo/cimento/nogueira/creme
