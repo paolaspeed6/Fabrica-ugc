@@ -14,3 +14,4 @@ excluidos_kevin_2026-12-11.json
 excluidos_kevin_2026-12-12.json
 excluidos_kevin_2026-12-15.json
 excluidos_kevin_2026-12-16.json
+excluidos_kevin_2026-12-17.json
