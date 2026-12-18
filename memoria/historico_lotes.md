@@ -3,6 +3,13 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 18/12 A (18/12; pedido 20261218-192453 do botão da Central do PC, teto US$ 9; trabalhos p747-p755)
+- 10 aprovados no conferir_ordem (5 fora). Pulado pelo Fichador p10 esteira ergométrica (foto 01 propaganda com selos; 02-04 com mulher usando). 27 vídeos na Conferir (1812A-01..09). US$ 3,70 (saldo 57,61 -> ~53,9; a dona recarregou).
+- Refs limpas pelo Fichador: p01 01c (marca d'água e selo), p05 01c (= foto 02 render limpo), p09 01c (tintas e textos apagados); p04 só a foto 02 (iMac/teclado na ref: proibidos na ficha).
+- Fase1: 7 refeitas por borda/Gemini. Sonnet reprovou 14 cenas; refeitas 1x as 9 que eram 1ª imagem. Falharam 2x: p03B, p03C, p05A, p05C, p06B (colchão com cavidades fundas, reprovado por mim), p09B, p09C. p03, p05 e p09 saíram com 1 cena só. p08 borda 96-100% era medida errada (6 cadeiras inteiras).
+- Fiscal final: 18 OK, 9 AVISO (p02 A/C lateral do assento marrom; p03 A/B/C cortina translúcida; p04 A/B/C puxadores prata; p06 B/C colchão azul-royal), 0 descartar. p04B com aviso do auditor (cena quase parada).
+- textos.py quebra com produto pulado (p10-textos.json sem leg_r): renomeei para p10-textos.pulado.json.
+
 ## Lista 17/12 C (17/12; pedido 20261217-153854 do botão da Central do PC, teto US$ 9; trabalhos p735-p746)
 - 14 aprovados no conferir_ordem (1 fora: perfume Rayhaan Obsidian, comissão). Pulados antes de gastar: p13 nobreak Ragtech (logo), p14 amortecedor/coxim Xsara Picasso (peça de veículo). 36 vídeos na Conferir (1712C-01..12). US$ 5,30 (saldo 12,86 -> 7,61).
 - Refs recortadas pelo Fichador: p01 01c/02c (base sem colchão; 02c primeiro porque a 01c tinha frascos na prateleira), p02 01c, p03 01c/02c, p04 02c, p05 01c (render da foto 08 sem TV), p07 01c (todas as fotos com propaganda), p08 03c, p10 01c (logo Decoratta), p12 01c. p09 Maleka só frasco rosa (fotos 03/04 roxo).
