@@ -650,7 +650,7 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-10-30,L3010a p02 kit 4 cadeiras amis rattan,B,cozinha integrada porta de vidro jardim,vinilico carvalho claro 15 cm,verde salvia liso,salvia/carvalho/branco
 2026-10-30,L3010a p02 kit 4 cadeiras amis rattan,C,varanda casa fim de tarde forro ripado,cimento queimado cinza claro,terracota lisa,terracota/cinza/madeira
 2026-10-30,L3010a p03 secador filamento sovol sh02,A,home office impressao 3d mesa carvalho,microcimento cinza claro,grafite fosco painel ripado,grafite/carvalho/preto
-2026-10-30,L3010a p03 secador filamento sovol sh02,B,garagem oficina bancada bétula,epoxi cinza,azul acinzentado liso,azul acinzentado/betula/preto
+2026-10-30,L3010a p03 secador filamento sovol sh02,B,garagem oficina bancada betula,epoxi cinza,azul acinzentado liso,azul acinzentado/betula/preto
 2026-10-30,L3010a p03 secador filamento sovol sh02,C,estudio maker noite luminaria de piso,concreto claro,terracota lisa,terracota/branco/concreto
 2026-10-30,L3010a p04 espreguicadeira inflavel on-sf003,A,jardim casa moderna manha gramado,grama baixa,estuque branco + vidro preto,verde/branco/bege
 2026-10-30,L3010a p04 espreguicadeira inflavel on-sf003,B,deck piscina casa branca tarde,deck teca 15 cm,estuque cinza claro + vidro,teca/turquesa/cinza claro
@@ -1417,7 +1417,7 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-11-14,L1411a p02 tenda-gazebo-3x3-pratiko,A,quintal piscina tarde dourada oliveiras buxinho tapete juta mesa teca,pavers porcelanato 60x120 cinza claro,muro estuque branco + sebe buxinho,branco/cinza/verde
 2026-11-14,L1411a p02 tenda-gazebo-3x3-pratiko,B,gramado casa de campo manha ipe florido sofa rattan tapete juta redondo,grama,pergolado pinus claro,verde/pinus/rattan
 2026-11-14,L1411a p02 tenda-gazebo-3x3-pratiko,C,deck casa de praia golden hour coqueiros cestos capim dourado,deck composto cinza claro,muro estuque branco,areia/branco/azul mar
-2026-11-14,L1411a p03 tenda-gazebo-3x3-dobravel,A,jardim chale lago manha hortensias branca bétula muro de pedra,pavers concreto bege claro,muro de pedra baixo,bege/branco/verde
+2026-11-14,L1411a p03 tenda-gazebo-3x3-dobravel,A,jardim chale lago manha hortensias branca betula muro de pedra,pavers concreto bege claro,muro de pedra baixo,bege/branco/verde
 2026-11-14,L1411a p03 tenda-gazebo-3x3-dobravel,B,rooftop predio golden hour capim ornamental almofadas tapete natural,deck porcelanato amadeirado cinza claro,guarda-corpo vidro,cinza/dourado/capim
 2026-11-14,L1411a p03 tenda-gazebo-3x3-dobravel,C,quintal de sitio tarde mangueira bananeira banco rustico cerca branca,grama,cerca madeira branca,verde/branco/terracota
 2026-11-14,L1411a p04 cama-camping-aluminio,A,glamping eco lodge manha pinheiros tenda lona samambaia tapete juta,deck carvalho palido,lona linho natural,linho/carvalho/pinus
@@ -1433,7 +1433,7 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-11-14,L1411a p07 banqueta-palha-dourada,B,varanda gourmet golden hour balcao freijo palmeira pendente cupula,porcelanato carvao grande,estuque verde petroleo suave,teal suave/freijo/dourado
 2026-11-14,L1411a p07 banqueta-palha-dourada,C,breakfast bar loft tarde janela voil oliveira balcao terrazzo claro tapete juta,concreto polido,tijolo branco pintado,branco/terrazzo/palha
 2026-11-14,L1411a p08 estante-giratoria-360,A,sala moderna tarde janela oliveira sofa linho tapete la creme,tabuas carvalho palido,branco quente liso,branco quente/carvalho/oliva
-2026-11-14,L1411a p08 estante-giratoria-360,B,quarto infantil manha cortina linho monstera banco branco tapete la redondo azul acinzentado,bétula clara,estuque lilas acinzentado,lilas acinzentado/betula/azul
+2026-11-14,L1411a p08 estante-giratoria-360,B,quarto infantil manha cortina linho monstera banco branco tapete la redondo azul acinzentado,betula clara,estuque lilas acinzentado,lilas acinzentado/betula/azul
 2026-11-14,L1411a p08 estante-giratoria-360,C,home office golden hour mesa nogueira cadeira rattan figueira lyrata,microcimento cinza quente,verde sage escuro liso,sage escuro/nogueira/rattan
 2026-11-14,L1411a p09 kit-2-cadeiras-lua,A,sala de estar apartamento manha janela alta sol folhas fiddle leaf mesa travertino tapete juta,porcelanato travertino bege grande,estuque rosa terracota liso,terracota/verde musgo/travertino
 2026-11-14,L1411a p09 kit-2-cadeiras-lua,B,recepcao de clinica tarde janela lateral sol rubber plant mesa lateral carvalho,cimento queimado claro polido,off-white liso + ripado freijo,off-white/freijo/verde musgo
@@ -2218,3 +2218,30 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,A,sala de estar manha,porcelanato amadeirado cinza-claro,azul-acinzentado fosco,azul-cinza/linho/carvalho/verde
 2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,B,suite de casal tarde,carvalho medio ripado,branco-quente liso,branco/carvalho/palha/verde
 2026-12-17,L1712C p12 tapete-sisal-150x200-bege-marrom,C,sala de estar noite abajur,porcelanato cimento claro 90x90,verde-musgo fosco,musgo/cimento/nogueira/creme
+2026-12-18,L1812A p06 kit-barraca-iglu-tribo-colchao-bomba,A,camping gramado beira de lago amanhecer,gramado baixo verde,lago calmo com colinas azuladas e pinheiros,verde/azul/dourado/marinho
+2026-12-18,L1812A p06 kit-barraca-iglu-tribo-colchao-bomba,B,camping deck de praia fim de tarde,deck de madeira cinza-claro,mar turquesa desfocado com dunas,turquesa/cinza/dourado/verde
+2026-12-18,L1812A p06 kit-barraca-iglu-tribo-colchao-bomba,C,clareira de eucaliptos manha,terra marrom com musgo,troncos de eucalipto claros com raios de sol,musgo/marrom/verde/dourado
+2026-12-18,L1812A p07 kit-3-lustres-bambu-cayman,A,cozinha moderna com ilha manha,porcelanato grafite grande,armarios verde-floresta fosco com teto de gesso branco,verde/branco/grafite/mel
+2026-12-18,L1812A p07 kit-3-lustres-bambu-cayman,B,sala de jantar noite,carvalho quente,cimento queimado cinza-claro com janela preta,cinza/nogueira/preto/mel
+2026-12-18,L1812A p07 kit-3-lustres-bambu-cayman,C,varanda gourmet coberta golden hour,porcelanato terracota,tijolo branco pintado com forro de ripas claras,branco/terracota/madeira/verde
+2026-12-18,L1812A p08 kit-6-cadeiras-aluminio-azul-mor,A,deck de piscina casa moderna manha,porcelanato cinza-claro com borda de piscina turquesa,estuque branco liso com palmeira,branco/turquesa/cinza/azul
+2026-12-18,L1812A p08 kit-6-cadeiras-aluminio-azul-mor,B,varanda gourmet coberta tarde,cimento queimado grafite,cobogo branco com vasos de zamioculca,grafite/branco/verde/azul
+2026-12-18,L1812A p08 kit-6-cadeiras-aluminio-azul-mor,C,faixa de praia fim de tarde,areia dourada firme,mar turquesa e ceu azul com coqueiros,dourado/turquesa/azul/verde
+2026-12-18,L1812A p09 compressor-aerografo-kit-limpeza,A,canto de arte em apartamento manha,carvalho claro com bancada de betula,branco-gelo liso com tela em branco,gelo/betula/creme/carvalho
+2026-12-18,L1812A p09 compressor-aerografo-kit-limpeza,B,bancada de modelismo na garagem tarde,bancada butcher block de carvalho com manta cinza,painel pegboard cinza,cinza/carvalho/preto/prata
+2026-12-18,L1812A p09 compressor-aerografo-kit-limpeza,C,bancada de cozinha gourmet manha,bancada de quartzo branco,azulejo verde-salvia claro tipo zellige,branco/salvia/madeira/preto
+2026-12-18,L1812A p01 lustre-cristal-6-lampadas,A,sala de jantar apartamento noite,porcelanato marmorizado bege polido 80x80,azul-marinho fosco,marinho/bege/carvalho/dourado
+2026-12-18,L1812A p01 lustre-cristal-6-lampadas,B,hall de entrada apartamento manha,marmore carrara claro polido,branco liso com boiserie,branco/carrara/carvalho/areia
+2026-12-18,L1812A p01 lustre-cristal-6-lampadas,C,sala de estar tarde,vinilico cinza-claro tabua larga com tapete redondo creme,cinza-perola lilas fosco,perola/cinza/creme/figueira
+2026-12-18,L1812A p02 banquetas-giratorias-kinney-cinza,A,cozinha integrada ilha manha,porcelanato travertino bege 60x60,azulejo branco 10x20 brilhante rejunte cinza,branco/travertino/quartzo/cinza
+2026-12-18,L1812A p02 banquetas-giratorias-kinney-cinza,B,varanda gourmet coberta fim de tarde,deck de cumaru,concreto aparente liso,concreto/cumaru/palmeira/branco
+2026-12-18,L1812A p02 banquetas-giratorias-kinney-cinza,C,bar de apartamento noite LED,porcelanato grafite polido,painel ripado marrom-cafe,cafe/grafite/ambar/preto
+2026-12-18,L1812A p03 cortina-voil-linho-7m-bege,A,sala de estar ampla manha,porcelanato off-white polido 120x120 com tapete cinza,grafite fosco,grafite/offwhite/bege/cinza
+2026-12-18,L1812A p03 cortina-voil-linho-7m-bege,B,suite de casal noite abajur,laminado cinza-claro,terracota queimado fosco,terracota/bege/branco/cinza
+2026-12-18,L1812A p03 cortina-voil-linho-7m-bege,C,sala de jantar tarde sol,porcelanato travertino claro,branco com painel de gesso ondulado,branco/travertino/bege/carvalho
+2026-12-18,L1812A p04 escrivaninha-madri-cinamomo,A,quarto de estudos manha,vinilico cinza-perola tabua larga,verde-agua claro fosco,menta/perola/branco/cinamomo
+2026-12-18,L1812A p04 escrivaninha-madri-cinamomo,B,sala com canto home office tarde,porcelanato cimento escuro 60x60 com tapete creme,rosa-antigo fosco,rosa-antigo/grafite/creme/cinamomo
+2026-12-18,L1812A p04 escrivaninha-madri-cinamomo,C,quarto jovem noite luminaria,tabua larga de cumaru,verde-garrafa escuro fosco,verde-garrafa/cumaru/preto/ambar
+2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,A,home office canto manha,porcelanato cimento claro 90x90,marsala/vinho fosco,marsala/branco/cimento/verde
+2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,B,home office apartamento tarde,laminado carvalho esbranquicado,cinza-chumbo fosco,chumbo/branco/carvalho-claro/preto
+2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,C,escritorio noite abajur,vinilico nogueira quente,azul-indigo fosco,indigo/nogueira/branco/ambar
