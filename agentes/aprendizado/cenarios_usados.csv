@@ -2245,3 +2245,24 @@ data,produto,cena,ambiente,piso,parede,paleta
 2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,A,home office canto manha,porcelanato cimento claro 90x90,marsala/vinho fosco,marsala/branco/cimento/verde
 2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,B,home office apartamento tarde,laminado carvalho esbranquicado,cinza-chumbo fosco,chumbo/branco/carvalho-claro/preto
 2026-12-18,L1812A p05 mesa-canto-escritorio-3-gavetas-branca,C,escritorio noite abajur,vinilico nogueira quente,azul-indigo fosco,indigo/nogueira/branco/ambar
+2026-12-19,L1912A p02 cadeira-jantar-edera-concha-cinza,A,sala de jantar apartamento manha sol,microcimento claro com tapete redondo de juta,verde-oliva fosco com janela e figueira,oliva/microcimento/juta/mel
+2026-12-19,L1912A p02 cadeira-jantar-edera-concha-cinza,B,sala de jantar casa noite luminaria latao,tabua larga de ipe escuro,azul-petroleo fosco,petroleo/ipe/latao/terracota
+2026-12-19,L1912A p02 cadeira-jantar-edera-concha-cinza,C,varanda gourmet coberta fim de tarde,porcelanato grafite fosco grande,pedra canjiquinha bege com porta de vidro preta,canjiquinha/grafite/verde/mel
+2026-12-19,L1912A p03 maquina-solda-inluss-mma-250a-kit,A,garagem de casa moderna manha,epoxi cinza-claro,bloco de concreto aparente cinza-claro com bancada de aco galvanizado,cinza/aco/preto/branco
+2026-12-19,L1912A p03 maquina-solda-inluss-mma-250a-kit,B,oficina de serralheria arrumada tarde,concreto polido areia,mostarda fosco com bancada de madeira escura,mostarda/areia/cumaru/preto
+2026-12-19,L1912A p03 maquina-solda-inluss-mma-250a-kit,C,area de servico oficina caseira fim de tarde,porcelanato cinza-chumbo fosco,tijolinho preto com bancada branca,preto/chumbo/branco/verde
+2026-12-19,L1912A p05 cooktop-4-bocas-fischer-platinium,A,cozinha planejada manha,porcelanato bege-areia grande,ripado de freijo com armarios off-white e bancada quartzo greige,freijo/areia/offwhite/verde
+2026-12-19,L1912A p05 cooktop-4-bocas-fischer-platinium,B,cozinha gourmet noite,porcelanato preto fosco,armarios verde-musgo com bancada e backsplash de granito branco,musgo/branco/preto/latao
+2026-12-19,L1912A p05 cooktop-4-bocas-fischer-platinium,C,cozinha integrada fim de tarde,ladrilho hidraulico cinza e branco,painel de pedra Sao Tome com bancada de quartzo terrazzo,pedra/cinza/branco/terrazzo
+2026-12-19,L1912A p06 cadeira-gamer-ergonomica-preta,A,home office manha sol,porcelanato amadeirado freijo 20x120 com tapete juta,azul-petroleo fosco,petroleo/freijo/preto/juta
+2026-12-19,L1912A p06 cadeira-gamer-ergonomica-preta,B,canto de sala tarde sol,cimento queimado claro com tapete juta,tijolinho branco pintado,branco/cimento/juta/preto
+2026-12-19,L1912A p06 cadeira-gamer-ergonomica-preta,C,quarto de estudos noite luminaria,carpete de la greige,verde-salvia fosco,salvia/greige/preto/ambar
+2026-12-19,L1912A p07 grade-protecao-cama-barra-apoio (pulado),A,quarto manha cortina de voil,tabua de carvalho claro com tapete juta,creme suave,creme/carvalho/branco/juta
+2026-12-19,L1912A p07 grade-protecao-cama-barra-apoio (pulado),B,quarto entardecer abajur,porcelanato grafite polido,azul-acinzentado fosco,azul-grisalho/grafite/cinza/ambar
+2026-12-19,L1912A p07 grade-protecao-cama-barra-apoio (pulado),C,suite tarde sol,tabua de freixo claro,marrom-cacau fosco,cacau/freixo/branco/dourado
+2026-12-19,L1912A p08 placa-partida-gerador-gn,A,bancada de tecnico oficina manha,epoxi grafite com bancada laminado branco,pegboard preto sobre parede branco-gelo,branco/grafite/preto/laranja
+2026-12-19,L1912A p08 placa-partida-gerador-gn,B,loft garagem tarde sol,cimento queimado claro com bancada inox escovado,tijolinho branco aparente,branco/inox/cimento/dourado
+2026-12-19,L1912A p08 placa-partida-gerador-gn,C,sala tecnica de casa noite luminaria,microcimento claro com bancada de ipe escuro,concreto aparente cinza medio,concreto/ipe/preto/ambar
+2026-12-19,L1912A p09 bike-spinning-zrse-magnetica,A,sala de estar manha sol,vinilico amadeirado cinza-escuro com tapete la creme,azul-denim claro,denim/grafite/creme/preto
+2026-12-19,L1912A p09 bike-spinning-zrse-magnetica,B,varanda fechada home gym tarde,deck de eucalipto claro,off-white quente,off-white/eucalipto/verde-folha/preto
+2026-12-19,L1912A p09 bike-spinning-zrse-magnetica,C,quarto noite abajur de piso,microcimento claro com tapete la off-white,ocre-mostarda fosco,ocre/microcimento/preto/ambar
