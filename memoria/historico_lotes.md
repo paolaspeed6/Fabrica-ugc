@@ -3,6 +3,12 @@
 
 # Detalhe por lote (movido do PROXIMO_LOTE.md em 10/11, o mais novo primeiro)
 
+## Lista 19/12 A (19/12; pedido 20261218-220239 do botão da Central do PC, teto US$ 6,60; trabalhos p756-p761)
+- 9 aprovados no conferir_ordem (2 fora por comissão). Pulados antes de gastar: p01 canhão de espuma Snow Black KERS (logo grande nos frascos), p04 nobreak Ragtech (logo, como em 17/12 C); pelo Fichador p07 grade de cama para idoso (propaganda e pessoas em todas as fotos). 18 vídeos na Conferir (1912A-02..09). US$ 2,57 (saldo 53,96 -> 51,41).
+- Refs limpas pelo Fichador: p02 01c (1 cadeira da foto de 2), p03 01c/03c (propaganda, soldador e faíscas pintados), p05 01c (chama apagada), p09 01c (logo/selos/garrafa cobertos).
+- Fase1: 3 refeitas por borda/Gemini. Sonnet reprovou 7; refeitas 1x as 6 que eram 1ª imagem (estado None + fase1 de novo): 5 aprovadas. Falharam 2x: p02B, p03A, p05A (p02, p03 e p05 com 2 cenas).
+- Fiscal final: 5 OK, 13 AVISO (p02B courino escuro; p03 A/B/C letreiro 290W e luvas com friso azul; p05 A/B/C grelhas finas; p06 A/B/C braço vazado; p09 A/B/C base em arco), 0 descartar. Avisos gravados nos conferir_docs antes do batch.
+
 ## Lista 18/12 A (18/12; pedido 20261218-192453 do botão da Central do PC, teto US$ 9; trabalhos p747-p755)
 - 10 aprovados no conferir_ordem (5 fora). Pulado pelo Fichador p10 esteira ergométrica (foto 01 propaganda com selos; 02-04 com mulher usando). 27 vídeos na Conferir (1812A-01..09). US$ 3,70 (saldo 57,61 -> ~53,9; a dona recarregou).
 - Refs limpas pelo Fichador: p01 01c (marca d'água e selo), p05 01c (= foto 02 render limpo), p09 01c (tintas e textos apagados); p04 só a foto 02 (iMac/teclado na ref: proibidos na ficha).
