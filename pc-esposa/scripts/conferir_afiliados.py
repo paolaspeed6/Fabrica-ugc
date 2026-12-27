@@ -275,10 +275,23 @@ def bipe(motivo='precisa de você no tablet'):
 
 
 def vivo(pid):
-    try:
-        os.kill(pid, 0)
-    except Exception:
-        return False
+    # 16/12: tirado os.kill(pid, 0) — no Windows isso manda Ctrl+C (CTRL_C_EVENT) em vez de só testar o processo.
+    # Agora pergunta ao Windows se o processo existe e está ativo (como rodar_fila.pid_vivo).
+    if os.name == 'nt':
+        import ctypes
+        k = ctypes.windll.kernel32
+        k.OpenProcess.restype = ctypes.c_void_p
+        k.GetExitCodeProcess.argtypes = [ctypes.c_void_p, ctypes.POINTER(ctypes.c_ulong)]
+        k.CloseHandle.argtypes = [ctypes.c_void_p]
+        h = k.OpenProcess(0x1000, False, int(pid))  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not h:
+            return False
+        try:
+            codigo = ctypes.c_ulong()
+            if not (k.GetExitCodeProcess(h, ctypes.byref(codigo)) and codigo.value == 259):  # STILL_ACTIVE
+                return False
+        finally:
+            k.CloseHandle(h)
     try:  # 22/11: existe mas não é um robô (pid reaproveitado, ex.: audiodg.exe) = não está vivo
         import pid_real
         if not pid_real.e_robo(pid):
@@ -452,11 +465,30 @@ def leve_pronta(im):
     return pagina_leve(im) and (foto_carregada(im) or icones_carregados(im))
 
 
+def faixa_creme_y(im):
+    """Centro (y) da faixa creme da comissão no painel de compartilhar; None se não houver.
+    Procura na coluna x de painel_creme, de faixa_y[0]-140 até faixa_y[1]+20, um trecho creme de 40+ px."""
+    x = 12  # 17/12: margem esquerda (em x=600 o valor "R$ xx,xx" vermelho cortava a faixa)
+    ini, run, melhor = None, 0, None
+    for y in range(max(0, P['faixa_y'][0] - 140), P['faixa_y'][1] + 20, 4):
+        r, g, b = cor(im, x, y)
+        if r > 245 and g > 240 and 225 < b < 250 and r - b > 5:
+            ini = y if ini is None else ini
+            run = y - ini
+        else:
+            if ini is not None and run >= 40 and melhor is None:
+                melhor = ini + run // 2
+            ini, run = None, 0
+    if ini is not None and run >= 40 and melhor is None:
+        melhor = ini + run // 2
+    return melhor
+
+
 def painel_compartilhar(im):
     """Painel 'Compartilhe Links para Ganhar Comissão': título branco (y~782), faixa creme
     da comissão (y~848) e o ícone verde do WhatsApp (70,955)."""
-    r, g, b = cor(im, *P['painel_creme'])
-    creme = r > 245 and g > 240 and 225 < b < 250 and r - b > 5
+    # 16/12: a Shopee pôs a faixa "Solicite uma amostra" e a faixa creme subiu: procura a creme numa faixa de altura
+    creme = faixa_creme_y(im) is not None
     zx, zy = P['painel_zap']
     zap = any(ps.e_verde(cor(im, zx + dx, zy + dy)) for dx in (-15, 0, 15) for dy in (-15, 0, 15))
     return ps.e_branco(cor(im, *P['painel_branco'])) and creme and zap
@@ -911,7 +943,10 @@ def conferir(link, tag, marcas):
         if r.get('comissao_rs') is not None:
             break
         time.sleep(1)
-    y_faixa = next((p[2] + 6 for p in pal if p[0] == 'Afiliados' and P['faixa_y'][0] < p[2] < P['faixa_y'][1]), P['faixa'][1])
+    y_creme = faixa_creme_y(im)  # 16/12: a faixa muda de altura (faixa "amostra" nova): usa onde ela está de verdade
+    y_faixa = next((p[2] + 6 for p in pal if p[0] == 'Afiliados'
+                    and (y_creme - 40 if y_creme else P['faixa_y'][0]) < p[2] < (y_creme + 40 if y_creme else P['faixa_y'][1])),
+                   y_creme or P['faixa'][1])
     marca('compartilhar')
     # Kevin (05/11): comissão baixa já descarta aqui, sem abrir a página de afiliado (~40 s a menos)
     corte = min(COMISSAO_MIN, COMISSAO_MIN_TAXA_ALTA)  # 15-20: a régua decide com a taxa e o v7

@@ -2992,7 +2992,13 @@ def main():
         abrir_janela()
         return
     os.makedirs(F['sons'], exist_ok=True)
-    srv = ThreadingHTTPServer(('127.0.0.1', PORTA), H)
+    # 17/12: no Windows, allow_reuse_address deixava 2 Centrais abrirem juntas no boot (a 2ª gastava CPU e
+    # duplicava os loops de celular). Sem ele, a 2ª não consegue a porta e fecha.
+    ThreadingHTTPServer.allow_reuse_address = False
+    try:
+        srv = ThreadingHTTPServer(('127.0.0.1', PORTA), H)
+    except OSError:  # outra Central já pegou a porta: esta sai (a outra abre a janela)
+        return
     if postando():  # a fila já estava rodando: garante o vigia junto
         garantir_vigia()
     threading.Thread(target=loop_status, daemon=True).start()

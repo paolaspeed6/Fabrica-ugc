@@ -271,6 +271,7 @@ def main():
             continue
         if r.returncode != 0:
             log(f'robô saiu com código {r.returncode} (captcha/login/erro) — parando a sequência')
+            ap.gravar_parada(ID_APARELHO, f'captcha/login/erro (código {r.returncode})')  # Paola 16/12: guardião não religa em cima de captcha
             return
 
 
