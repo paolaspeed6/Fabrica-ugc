@@ -244,9 +244,9 @@ def _regua_producao():
     except Exception:
         vid = 3
     try:
-        dias = int(ef.get('dias_validade_aprovado', 3))
+        dias = int(ef.get('dias_validade_aprovado', 7))  # a dona 27/12: 3 -> 7 dias
     except Exception:
-        dias = 3
+        dias = 7
     return com, vid, dias
 
 
