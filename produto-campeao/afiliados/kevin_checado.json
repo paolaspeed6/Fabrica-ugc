@@ -1,6 +1,6 @@
 {
- "quando": "2027-01-01T20:52:16.049908+00:00",
- "epoch": 1798836736.049918,
+ "quando": "2027-01-02T08:41:58.484850+00:00",
+ "epoch": 1798879318.484864,
  "titulos": [
   "excluidos_kevin_2026-12-17.json",
   "excluidos_kevin_2026-12-16.json",
@@ -19,7 +19,8 @@
   "excluidos_kevin_2026-11-10_bonus.json",
   "excluidos_kevin_2026-11-10.json",
   "excluidos_kevin_2026-11-10_inicial.json",
-  "excluidos_kevin_2026-12-23.json"
+  "excluidos_kevin_2026-12-23.json",
+  "excluidos_kevin_2027-01-01.json"
  ],
  "mods": {
   "excluidos_kevin_2026-12-17.json": "2026-12-17T19:11:03.701Z",
@@ -39,6 +40,7 @@
   "excluidos_kevin_2026-11-10_bonus.json": "2026-11-10T21:30:12.960Z",
   "excluidos_kevin_2026-11-10.json": "2026-11-10T19:29:30.604Z",
   "excluidos_kevin_2026-11-10_inicial.json": "2026-11-10T16:10:17.452Z",
-  "excluidos_kevin_2026-12-23.json": "2026-12-23T05:29:37.399Z"
+  "excluidos_kevin_2026-12-23.json": "2026-12-23T05:29:37.399Z",
+  "excluidos_kevin_2027-01-01.json": "2027-01-02T01:03:58.266Z"
  }
 }
